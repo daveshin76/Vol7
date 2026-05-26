@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>중등 독해 연습 자료 Vol. 7 — Phillips Leaders Academy</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700;900&family=Noto+Sans+KR:wght@300;400;500;700&family=DM+Serif+Display:ital@0;1&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0d1f3c; --gold: #c8a415; --gold-light: #f0d060;
+    --cream: #f8f5ee; --warm-white: #fffef9; --mid-gray: #556080;
+    --light-gray: #dde4f0; --accent-red: #b82020; --accent-blue: #1a4fa0;
+    --accent-green: #1a6640; --text-dark: #0d1f3c;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Noto Sans KR', sans-serif; background: var(--cream); color: var(--text-dark); line-height: 1.8; }
+  .cover {
+    min-height: 100vh;
+    background: linear-gradient(145deg, #0a1520 0%, #0d1f3c 50%, #0a1520 100%);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: 60px 40px; position: relative; overflow: hidden;
+  }
+  .cover-lines { position: absolute; inset: 0; opacity: 0.04;
+    background: repeating-linear-gradient(0deg, transparent, transparent 39px, rgba(200,164,21,1) 40px);
+  }
+  .cover-badge { position: relative; background: rgba(200,164,21,0.15); border: 1px solid rgba(200,164,21,0.4); color: var(--gold); font-family: 'Lato', sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 3px; text-transform: uppercase; padding: 8px 28px; border-radius: 2px; margin-bottom: 36px; }
+  .cover-icon { position: relative; font-size: 60px; margin-bottom: 12px; }
+  .cover-vol { position: relative; font-family: 'DM Serif Display', serif; font-size: clamp(72px,14vw,140px); color: transparent; -webkit-text-stroke: 2px rgba(200,164,21,0.35); line-height: 1; margin-bottom: 8px; }
+  .cover-title-ko { position: relative; font-family: 'Noto Serif KR', serif; font-size: clamp(24px,4.5vw,46px); font-weight: 900; color: #fff; letter-spacing: 2px; margin-bottom: 8px; }
+  .cover-title-ko span { color: var(--gold-light); }
+  .cover-topic { position: relative; font-family: 'Noto Serif KR', serif; font-size: clamp(15px,2.2vw,22px); font-weight: 400; color: rgba(240,208,96,0.8); letter-spacing: 3px; margin-bottom: 12px; }
+  .cover-subtitle { font-family: 'Lato', sans-serif; font-size: 13px; color: rgba(255,255,255,0.35); letter-spacing: 4px; text-transform: uppercase; margin-bottom: 56px; }
+  .cover-divider { width: 80px; height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); margin: 0 auto 36px; }
+  .cover-school { font-family: 'Lato', sans-serif; font-weight: 300; font-size: 14px; color: rgba(255,255,255,0.4); letter-spacing: 3px; text-transform: uppercase; }
+  .cover-date { font-family: 'DM Serif Display', serif; font-style: italic; font-size: 17px; color: rgba(200,164,21,0.7); margin-top: 14px; }
+  .section-header { text-align: center; padding: 72px 40px 52px; background: linear-gradient(135deg, #0a1520 0%, #0d1f3c 100%); color: white; position: relative; }
+  .section-header::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, transparent, #b82020 20%, #c8a415 50%, #1a4fa0 80%, transparent); }
+  .section-header h2 { font-family: 'Noto Serif KR', serif; font-size: 26px; font-weight: 700; margin-bottom: 8px; }
+  .section-header p { font-size: 13px; color: rgba(200,164,21,0.5); letter-spacing: 3px; font-family: 'Lato', sans-serif; text-transform: uppercase; }
+  .container { max-width: 900px; margin: 0 auto; padding: 60px 40px 100px; }
+  .passage-card { background: var(--warm-white); border-radius: 4px; margin-bottom: 48px; overflow: hidden; box-shadow: 0 2px 20px rgba(13,31,60,0.08); transition: box-shadow 0.3s; }
+  .passage-card:nth-child(3n+1) { border-left: 4px solid var(--accent-red); }
+  .passage-card:nth-child(3n+2) { border-left: 4px solid var(--accent-blue); }
+  .passage-card:nth-child(3n)   { border-left: 4px solid var(--accent-green); }
+  .passage-card:hover { box-shadow: 0 8px 36px rgba(13,31,60,0.14); }
+  .card-header { background: linear-gradient(135deg, #0a1520 0%, #0d1f3c 100%); padding: 20px 28px; display: flex; align-items: center; gap: 16px; }
+  .card-num { font-family: 'DM Serif Display', serif; font-size: 36px; color: var(--gold); line-height: 1; min-width: 44px; }
+  .card-title-block { flex: 1; }
+  .card-label { font-family: 'Lato', sans-serif; font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: rgba(255,255,255,0.3); margin-bottom: 2px; }
+  .card-theme { font-family: 'Noto Serif KR', serif; font-size: 15px; font-weight: 700; color: #fff; }
+  .card-type { font-family: 'Lato', sans-serif; font-size: 11px; color: rgba(200,164,21,0.65); letter-spacing: 1px; margin-top: 3px; }
+  .card-body { padding: 28px; }
+  .ko-text { background: #f0ecfa; border-radius: 3px; padding: 22px 24px; margin-bottom: 20px; border-left: 3px solid var(--accent-blue); }
+  .ko-text p { font-family: 'Noto Serif KR', serif; font-size: 15px; color: var(--text-dark); line-height: 2.1; margin-bottom: 10px; }
+  .ko-text p:last-child { margin-bottom: 0; }
+  .en-text { background: #e8f0e8; border-radius: 3px; padding: 20px 24px; margin-bottom: 20px; border-left: 3px solid var(--accent-green); }
+  .en-label { font-family: 'Lato', sans-serif; font-size: 9px; letter-spacing: 3px; text-transform: uppercase; color: var(--accent-green); margin-bottom: 8px; font-weight: 700; }
+  .en-text p { font-family: 'Lato', sans-serif; font-size: 14px; line-height: 1.9; color: #1a3a1a; }
+  .vocab-section { border-top: 1px solid var(--light-gray); padding-top: 20px; margin-top: 4px; }
+  .vocab-label { font-family: 'Lato', sans-serif; font-size: 9px; letter-spacing: 3px; text-transform: uppercase; color: var(--mid-gray); margin-bottom: 12px; font-weight: 700; }
+  .vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px; }
+  .vocab-item { background: #eae4f5; border-radius: 3px; padding: 8px 12px; }
+  .vocab-word { font-family: 'Noto Sans KR', sans-serif; font-size: 13px; font-weight: 700; color: var(--navy); }
+  .vocab-def { font-family: 'Noto Sans KR', sans-serif; font-size: 11.5px; color: var(--mid-gray); line-height: 1.5; margin-top: 2px; }
+  .main-idea { background: linear-gradient(135deg, #0a1520 0%, #0d1f3c 100%); border-radius: 3px; padding: 16px 22px; margin-top: 20px; display: flex; gap: 14px; align-items: flex-start; }
+  .main-idea-icon { font-size: 18px; line-height: 1; margin-top: 2px; flex-shrink: 0; }
+  .main-idea-label { font-family: 'Lato', sans-serif; font-size: 9px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 5px; font-weight: 700; }
+  .main-idea-text { font-family: 'Noto Sans KR', sans-serif; font-size: 13.5px; color: rgba(255,255,255,0.9); line-height: 1.7; }
+  .reading-log { display: flex; gap: 24px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--light-gray); }
+  .log-box { display: flex; align-items: center; gap: 8px; font-family: 'Lato', sans-serif; font-size: 11px; color: var(--mid-gray); }
+  .log-box span { background: white; border: 1px solid var(--light-gray); border-radius: 2px; padding: 3px 32px; color: #ccc; }
+  .back-cover { background: linear-gradient(135deg, #0a1520 0%, #0d1f3c 100%); padding: 80px 40px; text-align: center; color: rgba(255,255,255,0.4); }
+  .back-cover .logo { font-family: 'DM Serif Display', serif; font-size: 32px; color: var(--gold); margin-bottom: 8px; }
+  .back-cover p { font-family: 'Lato', sans-serif; font-size: 12px; letter-spacing: 2px; line-height: 1.9; }
+  @media (max-width:600px){ .container{padding:40px 20px 80px;} .card-body{padding:20px;} .vocab-grid{grid-template-columns:1fr;} .reading-log{flex-direction:column;gap:8px;} }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="cover-lines"></div>
+  <div class="cover-badge">Phillips Leaders Academy</div>
+  <div class="cover-icon">📝</div>
+  <div class="cover-vol">Vol.7</div>
+  <h1 class="cover-title-ko">중등 <span>독해</span> 연습 자료</h1>
+  <p class="cover-topic">수능 빈출 논쟁 · CSAT Critical Debates</p>
+  <p class="cover-subtitle">50 Essential Arguments for CSAT Reading</p>
+  <div class="cover-divider"></div>
+  <p class="cover-school">Phillips Leaders Academy</p>
+  <p class="cover-date">2025</p>
+</div>
+
+<div class="section-header">
+  <h2>수능 빈출 논쟁 독해 지문 50선</h2>
+  <p>CSAT · Critical Reading · Argument · Counterargument · Vol. 7</p>
+</div>
+
+<div class="container">
+
+<!-- 01 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">01</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">예술의 목적 — 아름다움인가, 사회적 메시지인가 · Art for Art's Sake vs. Art for Society</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>"예술을 위한 예술(l'art pour l'art)" 입장은 예술이 도덕적·정치적 목적에 종속되어서는 안 된다고 주장한다. 예술의 가치는 그 자체에 있으며, 아름다움과 형식적 완성이 유일한 기준이라는 것이다. 오스카 와일드는 "모든 예술은 완전히 쓸모없다"고 역설적으로 선언했다.</p><p>반면, 예술을 사회 변화의 도구로 보는 입장은 예술이 현실의 모순을 드러내고 의식을 일깨우는 책임이 있다고 본다. 피카소의 게르니카, 봉준호의 영화는 예술이 사회 비판의 강력한 매개체가 될 수 있음을 보여준다. 그러나 가장 위대한 예술은 형식적 아름다움과 인간 조건에 대한 깊은 통찰을 동시에 갖는다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>The "art for art's sake" position argues art should not be subordinated to moral or political purposes. Oscar Wilde paradoxically declared "all art is quite useless." The opposing view holds art has a responsibility to expose social contradictions and awaken consciousness. Picasso's Guernica and Bong Joon-ho's films demonstrate art's power as social critique. Yet the greatest art simultaneously possesses formal beauty and deep insight into the human condition.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">예술을 위한 예술</div><div class="vocab-def">예술이 외부 목적 없이 그 자체로 가치를 가진다는 미학적 입장</div></div>
+      <div class="vocab-item"><div class="vocab-word">형식적 완성</div><div class="vocab-def">구성, 리듬, 구조 등 예술의 형식적 요소가 완벽한 상태</div></div>
+      <div class="vocab-item"><div class="vocab-word">사회 비판(social critique)</div><div class="vocab-def">사회의 모순이나 문제를 예술적으로 드러내고 문제 제기하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">매개체(medium)</div><div class="vocab-def">생각이나 메시지를 전달하는 수단이나 도구</div></div>
+      <div class="vocab-item"><div class="vocab-word">인간 조건(human condition)</div><div class="vocab-def">모든 인간이 직면하는 실존적 상황과 경험의 총체</div></div>
+      <div class="vocab-item"><div class="vocab-word">역설적(paradoxically)</div><div class="vocab-def">표면상 모순처럼 보이지만 깊은 진리를 담고 있는 방식</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">예술의 목적을 둘러싼 '아름다움 추구'와 '사회적 메시지' 사이의 논쟁은 위대한 예술이 두 가지를 동시에 달성함으로써 극복된다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 02 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">02</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">과학과 윤리 — 연구의 자유는 무한한가 · Science and Ethics: Is Research Freedom Unlimited?</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>과학 연구의 자유는 근대 문명의 핵심 가치이다. 특히 기초 과학 연구에서, 현재의 윤리적 기준으로 미래의 유용성을 판단하는 것은 불가능하다. 그러나 연구의 자유가 무제한일 수는 없다. 인체를 대상으로 한 실험, 생물 무기 개발, 핵 기술의 확산은 인류 전체를 위협할 수 있다.</p><p>나치 독일의 인체 실험은 과학이 윤리적 규제 없이 얼마나 잔인해질 수 있는지를 보여준다. 현대 과학 윤리는 자율규제(IRB)와 국제 협약을 통해 이 긴장을 관리한다. 지식 추구의 자유와 인간 존엄성 보호 사이의 균형은 지속적 협상의 문제이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Freedom of scientific research is a core value of modern civilization, but it cannot be unlimited. Human experimentation, bioweapons, and nuclear proliferation can threaten all of humanity. Nazi medical experiments demonstrated how brutal science can become without ethical regulation. Modern research ethics manages this tension through IRBs and international conventions. The balance between freedom of inquiry and protection of human dignity is a matter of ongoing negotiation.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">연구 자유</div><div class="vocab-def">과학자가 제한 없이 지식을 탐구할 수 있는 권리</div></div>
+      <div class="vocab-item"><div class="vocab-word">IRB(기관 윤리위원회)</div><div class="vocab-def">연구 대상자의 권리와 안전을 보호하기 위해 연구를 심사하는 기관</div></div>
+      <div class="vocab-item"><div class="vocab-word">생물 무기(bioweapon)</div><div class="vocab-def">세균이나 바이러스를 이용한 대량 살상 무기</div></div>
+      <div class="vocab-item"><div class="vocab-word">자율규제</div><div class="vocab-def">외부 강제 없이 스스로 규칙을 정하고 따르는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">인간 존엄성</div><div class="vocab-def">인간으로서 마땅히 존중받아야 할 본질적 가치</div></div>
+      <div class="vocab-item"><div class="vocab-word">긴장(tension)</div><div class="vocab-def">두 가치나 원칙이 서로 충돌하는 상태</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">과학 연구의 자유는 인류 진보의 기반이지만 무제한일 수 없으며, 지식 추구와 인간 존엄성 보호 사이의 균형이 지속적으로 협상되어야 한다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 03 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">03</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">자연은 정복의 대상인가, 공존의 파트너인가 · Nature: Conquest or Coexistence?</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>서구 근대 문명은 자연을 인간이 활용하고 통제해야 할 자원으로 보는 시각을 발전시켰다. 프랜시스 베이컨은 과학을 통해 "자연을 굴복시켜야 한다"고 선언했다. 그러나 이 관점은 기후 변화, 생물 다양성 감소, 생태계 붕괴라는 결과를 낳았다.</p><p>원주민 문화는 오랫동안 자연을 공동체의 일원으로 보아왔다. 자연의 권리(rights of nature) 개념은 강, 숲, 산에도 법적 인격을 부여해야 한다고 주장한다. 에콰도르와 뉴질랜드는 이미 자연물에 법적 권리를 부여했다. 인류의 생존은 정복이 아닌 청지기 의식(stewardship)으로의 전환에 달려 있다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Western modernity developed a view of nature as a resource to be utilized and controlled. Francis Bacon declared science must "subdue nature." Yet this view has produced climate change, biodiversity loss, and ecosystem collapse. Indigenous cultures long regarded nature as a community member. The concept of "rights of nature" argues rivers, forests, and mountains should be granted legal personhood — Ecuador and New Zealand have already done so. Humanity's survival depends on transitioning from conquest to stewardship.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">청지기 의식(stewardship)</div><div class="vocab-def">자신의 것이 아닌 것을 맡아 책임감 있게 돌보고 관리하는 자세</div></div>
+      <div class="vocab-item"><div class="vocab-word">자연의 권리</div><div class="vocab-def">자연물에게 인간과 유사한 법적 권리를 부여하는 개념</div></div>
+      <div class="vocab-item"><div class="vocab-word">생물 다양성</div><div class="vocab-def">지구상에 존재하는 생물 종의 다양함</div></div>
+      <div class="vocab-item"><div class="vocab-word">법적 인격</div><div class="vocab-def">법적으로 권리와 의무를 가질 수 있는 지위</div></div>
+      <div class="vocab-item"><div class="vocab-word">원주민</div><div class="vocab-def">특정 지역에서 오래 전부터 살아온 토착민</div></div>
+      <div class="vocab-item"><div class="vocab-word">생태계 붕괴</div><div class="vocab-def">생태계의 구성 요소들이 기능을 잃고 무너지는 현상</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">자연을 정복 대상으로 보는 근대적 시각은 생태 위기를 낳았으며, 인류의 생존을 위해 자연과의 공존과 청지기 의식으로의 전환이 필요하다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 04 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">04</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">개인의 자유와 공동체의 이익 · Individual Freedom vs. the Common Good</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>자유주의 전통은 개인의 자유를 최고 가치로 삼는다. 존 스튜어트 밀의 "해악 원칙(harm principle)"에 따르면, 타인에게 해를 끼치지 않는 한 개인은 원하는 대로 행동할 자유가 있다. 이 원칙은 표현의 자유, 종교의 자유, 사생활 보호의 철학적 토대이다.</p><p>그러나 개인의 자유가 공동체의 이익과 충돌할 때 문제가 생긴다. 코로나19 팬데믹에서 마스크 착용과 백신 접종의 강제 여부는 "개인의 신체적 자율성 vs. 공중 보건"의 긴장을 극적으로 보여주었다. 공동체주의자들은 순수한 개인주의가 공동체의 유대를 해친다고 주장한다. 권리와 의무는 분리될 수 없다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>The liberal tradition holds individual freedom as the highest value. Mill's "harm principle" states that as long as one doesn't harm others, one is free to act as desired — the foundation of freedom of expression, religion, and privacy. Yet problems arise when individual freedom conflicts with the common good. COVID-19 debates over mandatory masking and vaccination dramatically illustrated the tension between "individual bodily autonomy vs. public health." Communitarians argue that pure individualism erodes community bonds; rights and responsibilities cannot be separated.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">해악 원칙(harm principle)</div><div class="vocab-def">타인에게 해를 끼치지 않는 한 개인 자유를 제한할 수 없다는 원칙</div></div>
+      <div class="vocab-item"><div class="vocab-word">신체적 자율성</div><div class="vocab-def">자신의 몸에 대해 스스로 결정할 수 있는 권리</div></div>
+      <div class="vocab-item"><div class="vocab-word">공중 보건(public health)</div><div class="vocab-def">사회 전체의 건강을 보호하고 증진하는 분야</div></div>
+      <div class="vocab-item"><div class="vocab-word">공동체주의(communitarianism)</div><div class="vocab-def">개인보다 공동체의 역할과 가치를 강조하는 사상</div></div>
+      <div class="vocab-item"><div class="vocab-word">자유주의(liberalism)</div><div class="vocab-def">개인의 자유와 권리를 최고 가치로 보는 사상</div></div>
+      <div class="vocab-item"><div class="vocab-word">공동선(common good)</div><div class="vocab-def">사회 전체의 이익과 복지</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">개인의 자유와 공동체의 이익은 끊임없이 긴장 관계에 있으며, 권리와 의무를 통합하는 균형 있는 시각이 필요하다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 05 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">05</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">언어가 사고를 결정하는가 · Does Language Determine Thought?</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>사피어-워프 가설은 우리가 사용하는 언어가 사고 방식과 세계관을 결정한다고 주장한다. 강한 버전(언어 결정론)은 우리는 언어로 표현할 수 있는 것만 생각할 수 있다고 본다. 이누이트족은 눈(雪)을 표현하는 단어가 수십 개이고, 이것이 눈에 대한 섬세한 지각을 가능하게 한다는 것이다.</p><p>그러나 약한 버전(언어적 상대성)은 언어가 사고에 영향을 주지만 결정하지는 않는다고 본다. 인간은 언어가 없어도 이미지, 감각, 정서를 통해 사고한다. 핑커 등은 언어 이전에 "사고의 언어(Mentalese)"가 존재한다고 주장한다. 현재 약한 언어적 상대성이 더 지지받는다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>The Sapir-Whorf hypothesis argues that language determines thought. The strong version (linguistic determinism) holds we can only think what we can express in language. Inuit peoples' dozens of words for snow enable finer perception of it. Yet the weak version (linguistic relativity) holds language influences but doesn't determine thought. Humans think through images and emotions even without language. Pinker and others argue for a pre-linguistic "language of thought" (Mentalese). The weak version currently enjoys more support.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">사피어-워프 가설</div><div class="vocab-def">사용하는 언어가 사고 방식과 세계 인식에 영향을 준다는 이론</div></div>
+      <div class="vocab-item"><div class="vocab-word">언어 결정론</div><div class="vocab-def">언어가 사고를 완전히 결정한다는 강한 입장</div></div>
+      <div class="vocab-item"><div class="vocab-word">언어적 상대성</div><div class="vocab-def">언어가 사고에 영향을 미치지만 결정하지는 않는다는 약한 입장</div></div>
+      <div class="vocab-item"><div class="vocab-word">지각(perception)</div><div class="vocab-def">감각을 통해 외부 세계를 인식하는 과정</div></div>
+      <div class="vocab-item"><div class="vocab-word">사고의 언어(Mentalese)</div><div class="vocab-def">자연 언어와 독립적으로 존재한다는 내면의 보편적 사고 언어</div></div>
+      <div class="vocab-item"><div class="vocab-word">세계관(worldview)</div><div class="vocab-def">세상을 이해하고 해석하는 포괄적인 시각과 믿음 체계</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">언어가 사고를 결정하는지 또는 영향만 주는지의 논쟁에서, 현재는 약한 언어적 상대성이 더 지지받으며 언어와 사고는 상호 영향 관계임이 인정된다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 06 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">06</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">역사는 반복되는가 · Does History Repeat Itself?</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>마크 트웨인은 "역사는 반복되지 않지만, 운을 맞춘다"고 했다. 순환사관은 로마 제국의 흥망이 다른 제국의 흥망을 예고하듯, 역사가 비슷한 패턴으로 반복된다고 본다. 투키디데스의 함정은 새로운 강대국이 기존 패권국에 도전할 때 전쟁이 발생한다는 패턴을 설명한다.</p><p>반면, 진보사관은 인류가 과거로부터 배우며 발전한다고 본다. 민주주의의 확산, 인권 개선, 극빈층 감소는 역사가 일방적으로 반복되지 않음을 보여준다. 역사에서 배우는 능력 자체가 반복을 끊을 수 있다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Mark Twain said "history doesn't repeat itself, but it rhymes." The cyclical theory holds history repeats in similar patterns. The "Thucydides Trap" describes the pattern of war when a rising power challenges an existing hegemon — claimed to apply to the US-China relationship today. By contrast, the progressive theory holds humanity learns from the past: the spread of democracy, improvements in human rights, and reduction of extreme poverty suggest history is not simply cyclical.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">순환사관</div><div class="vocab-def">역사가 비슷한 패턴으로 반복된다는 역사관</div></div>
+      <div class="vocab-item"><div class="vocab-word">투키디데스의 함정</div><div class="vocab-def">신흥 강대국과 기존 패권국의 충돌이 전쟁을 낳는 역사적 패턴</div></div>
+      <div class="vocab-item"><div class="vocab-word">패권국(hegemon)</div><div class="vocab-def">국제 질서를 지배하는 최강의 국가</div></div>
+      <div class="vocab-item"><div class="vocab-word">진보사관</div><div class="vocab-def">역사가 더 나은 방향으로 발전한다고 보는 역사관</div></div>
+      <div class="vocab-item"><div class="vocab-word">흥망(rise and fall)</div><div class="vocab-def">강성해졌다가 쇠퇴하는 과정</div></div>
+      <div class="vocab-item"><div class="vocab-word">극빈층</div><div class="vocab-def">최저 생계를 유지하기도 어려운 가장 극심한 빈곤 상태</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">역사의 반복성을 둘러싼 순환사관과 진보사관의 논쟁에서, 역사는 완전히 반복되지는 않지만 유사한 패턴을 보이며 배움을 통해 반복을 끊을 수 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 07 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">07</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">기술 결정론 vs. 사회 구성주의 · Technological Determinism vs. Social Constructivism</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>기술 결정론은 기술이 사회 변화의 주요 동인이라고 주장한다. 인쇄술이 종교개혁을, 증기기관이 산업혁명을, 인터넷이 정보화 사회를 만들었다는 것이다. 마샬 맥루한은 "미디어가 메시지다"라고 선언하며, 기술 자체가 인간의 인식과 사회구조를 변형시킨다고 보았다.</p><p>반면, 사회 구성주의는 기술이 사회적 맥락 속에서 형성된다고 본다. 같은 기술이 다른 사회에서 다르게 사용된다. 핵기술이 어떤 나라에서는 에너지로, 어떤 나라에서는 무기로 사용되는 것이 그 예이다. 실제로는 기술과 사회가 서로를 공동 형성(co-shape)하는 복잡한 상호작용이 이루어진다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Technological determinism argues technology is the primary driver of social change — printing led to the Reformation, the steam engine to the Industrial Revolution. McLuhan declared "the medium is the message." Social constructivism holds technology is shaped by social context: the same technology is used differently in different societies — nuclear technology becomes energy or weapons. In reality, technology and society engage in complex mutual co-shaping.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">기술 결정론</div><div class="vocab-def">기술이 사회 변화의 주요 원인이라고 보는 이론</div></div>
+      <div class="vocab-item"><div class="vocab-word">사회 구성주의</div><div class="vocab-def">사회적 맥락과 인간의 실천이 기술의 의미와 형태를 결정한다는 이론</div></div>
+      <div class="vocab-item"><div class="vocab-word">미디어가 메시지다</div><div class="vocab-def">맥루한의 개념: 콘텐츠보다 기술 매체 자체가 더 큰 영향을 미친다</div></div>
+      <div class="vocab-item"><div class="vocab-word">가치 중립</div><div class="vocab-def">특정 가치나 이해관계와 무관한 상태</div></div>
+      <div class="vocab-item"><div class="vocab-word">공동 형성(co-shaping)</div><div class="vocab-def">두 요소가 서로 영향을 주고받으며 함께 변화하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">사회적 맥락</div><div class="vocab-def">특정 현상이 일어나는 사회적·역사적·문화적 배경</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">기술이 사회를 결정한다는 기술 결정론과 사회가 기술을 형성한다는 구성주의 모두 일면의 진실을 가지며, 실제로는 양자의 복잡한 상호작용이 이루어진다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 08 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">08</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">감정과 이성 — 어느 것이 더 신뢰할 만한가 · Emotion vs. Reason</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>서양 철학 전통은 오랫동안 이성을 감정보다 우월한 것으로 보았다. 플라톤은 이성이 기개와 욕망을 다스려야 한다고 보았다. 데카르트는 감각과 감정을 배제하고 순수한 이성에서 진리를 찾으려 했다.</p><p>그러나 신경과학자 안토니오 다마시오는 이 이분법에 도전한다. 감정을 처리하는 뇌 부위가 손상된 환자들은 논리적 추론 능력은 유지되었지만 일상적 결정을 내리지 못했다. 다마시오는 감정이 이성적 판단을 돕는 신호라고 주장한다(신체 표지 가설). 최고의 도덕적·창의적 판단은 이성과 감정의 통합에서 나온다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Western philosophy long considered reason superior to emotion. Plato held reason should govern spirit and desire; Descartes sought truth in pure reason. Yet neuroscientist Damasio challenged this dichotomy: patients with damaged emotion-processing brain regions retained logical reasoning but couldn't make everyday decisions. He argues emotions serve as signals assisting rational judgment — the "somatic marker hypothesis." The highest moral and creative judgments emerge from the integration of reason and emotion.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">이성(reason)</div><div class="vocab-def">논리적으로 사고하고 판단하는 인간의 능력</div></div>
+      <div class="vocab-item"><div class="vocab-word">신체 표지 가설</div><div class="vocab-def">감정이 의사 결정을 안내하는 신호 역할을 한다는 다마시오의 이론</div></div>
+      <div class="vocab-item"><div class="vocab-word">이분법(dichotomy)</div><div class="vocab-def">두 가지 상반된 범주로 나누는 사고 방식</div></div>
+      <div class="vocab-item"><div class="vocab-word">도덕적 판단</div><div class="vocab-def">행동의 옳고 그름을 평가하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">편향(bias)</div><div class="vocab-def">한쪽으로 치우쳐 공정하지 않은 경향이나 오류</div></div>
+      <div class="vocab-item"><div class="vocab-word">통합(integration)</div><div class="vocab-def">서로 다른 요소들이 결합하여 하나의 전체를 이루는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">이성이 감정보다 우월하다는 전통적 관점과 달리, 신경과학은 감정이 이성적 판단을 돕는 신호임을 보여주며 두 요소의 통합이 최선임을 시사한다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 09 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">09</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">교육의 목적 — 인재 양성인가 인간 형성인가 · Education: Human Capital or Human Formation?</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>현대 교육은 두 가지 상충하는 목적 사이에 서 있다. 첫째는 경제적 생산성 향상을 위한 인적 자본(human capital) 형성이다. OECD의 PISA 테스트, 취업률, 국가 경쟁력 지표가 이 관점을 반영한다. 둘째는 완전한 인간을 기르는 형성교육(Bildung)이다. 독일 교육 전통에서 유래한 이 개념은 도덕적 성품, 비판적 사고, 자아 실현, 민주 시민 의식을 기르는 것을 교육의 본질로 본다.</p><p>이 두 관점의 충돌은 인문학 전공 축소, 직업 교육 확대 논쟁으로 나타난다. 진정한 교육은 이 두 목적을 통합해야 한다. 좋은 시민이 좋은 노동자이기도 하며, 창의적 사고자가 경제적으로도 생산적이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Modern education stands between two conflicting purposes: forming human capital for economic productivity (reflected in PISA, employment rates, competitiveness indicators), and formative education (Bildung) cultivating moral character, critical thinking, self-realization, and democratic citizenship. Martha Nussbaum argued humanities education is essential for democracy. This tension manifests in debates over reducing humanities and expanding vocational education. True education must integrate both: the good citizen is also a good worker; the creative thinker is also economically productive.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">인적 자본(human capital)</div><div class="vocab-def">교육과 훈련을 통해 향상된 개인의 생산 능력</div></div>
+      <div class="vocab-item"><div class="vocab-word">형성교육(Bildung)</div><div class="vocab-def">단순한 지식 전달을 넘어 전인적 성장을 추구하는 교육 이념</div></div>
+      <div class="vocab-item"><div class="vocab-word">민주 시민 의식</div><div class="vocab-def">민주주의 사회에서 책임 있게 참여하는 시민으로서의 자질</div></div>
+      <div class="vocab-item"><div class="vocab-word">인문학(humanities)</div><div class="vocab-def">언어, 문학, 역사, 철학 등 인간과 문화를 탐구하는 학문</div></div>
+      <div class="vocab-item"><div class="vocab-word">자아 실현</div><div class="vocab-def">자신의 잠재력을 최대한 발휘하며 성장하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">직업 교육</div><div class="vocab-def">특정 직업에 필요한 기술과 지식을 가르치는 교육</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">교육을 경제적 인적 자본 형성으로만 보는 시각과 전인적 인간 형성으로 보는 시각은 충돌하지만, 진정한 교육은 두 목적의 통합에서 이루어진다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 10 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">10</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">지식의 한계 — 우리는 얼마나 알 수 있는가 · The Limits of Knowledge</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>인식론의 핵심 문제 중 하나는 지식의 한계이다. 칸트는 우리가 사물 "그 자체(Ding an sich)"를 알 수 없으며, 오직 우리의 감각과 인지 구조를 통해 걸러진 현상(phenomena)만 알 수 있다고 주장했다. 과학적 실재론자들은 과학이 실재 세계를 점진적으로 올바르게 기술한다고 믿는다. 반면 반실재론자들은 과학 이론이 실재를 기술하는 것이 아니라 단지 현상을 저장하는 도구라고 본다.</p><p>AI 시대에 이 문제는 새로운 차원을 얻는다. AI는 인간이 이해하지 못하는 패턴을 인식하고 예측할 수 있다. 이것이 지식인가, 아니면 단순한 상관관계 탐지인가? 이해 없는 지식이 가능한가?</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Kant argued we cannot know things "in themselves" (Ding an sich) — only phenomena filtered through our senses and cognitive structure. Scientific realists believe science progressively and correctly describes reality; anti-realists hold theories are merely tools for organizing phenomena. In the AI age, the question gains new significance: AI can recognize and predict patterns humans don't understand. Is this knowledge? Or merely detecting correlations? Is knowledge without understanding possible?</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">인식론(epistemology)</div><div class="vocab-def">지식의 본질과 범위, 가능성을 탐구하는 철학의 한 분야</div></div>
+      <div class="vocab-item"><div class="vocab-word">사물 그 자체(thing-in-itself)</div><div class="vocab-def">칸트의 개념: 인간의 인식을 넘어 독립적으로 존재하는 실재</div></div>
+      <div class="vocab-item"><div class="vocab-word">현상(phenomena)</div><div class="vocab-def">인간의 감각과 인지를 통해 경험되는 사물의 외적 모습</div></div>
+      <div class="vocab-item"><div class="vocab-word">과학적 실재론</div><div class="vocab-def">과학 이론이 실재 세계를 올바르게 기술한다는 입장</div></div>
+      <div class="vocab-item"><div class="vocab-word">반실재론(anti-realism)</div><div class="vocab-def">과학 이론이 실재 기술이 아닌 현상 예측 도구라는 입장</div></div>
+      <div class="vocab-item"><div class="vocab-word">상관관계(correlation)</div><div class="vocab-def">두 변수가 함께 변화하는 통계적 관계 (인과관계와 구별)</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">칸트의 인식 한계론에서 AI 시대의 '이해 없는 지식'까지, 우리가 알 수 있는 것의 범위와 본질은 지속적 철학적 논쟁의 주제이다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 11 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">11</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">세계화 — 혜택인가 위협인가 · Globalization: Benefit or Threat?</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>세계화 지지자들은 자유무역이 전반적인 경제 성장을 이끌고, 개발도상국의 빈곤을 줄이며, 다양한 문화 간 이해를 높인다고 주장한다. 1990년 이후 10억 명 이상이 극빈에서 벗어난 것은 세계화의 성과로 꼽힌다. 그러나 선진국 내 제조업 일자리가 저임금 국가로 이전되면서 중산층이 피해를 봤다. 문화 획일화(cultural homogenization) — 맥도날드와 할리우드가 전 세계 지역 문화를 잠식하는 현상 — 도 우려된다.</p><p>코로나19 팬데믹과 우크라이나 전쟁은 세계화의 취약성을 드러냈다. 공급망의 상호 의존성이 한 지역의 위기를 전 세계 위기로 만들었다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Globalization advocates argue free trade drives growth, reduces poverty in developing nations, and promotes cross-cultural understanding — citing over one billion people escaping extreme poverty since 1990. Yet manufacturing jobs migrated to low-wage countries, harming the middle class. Cultural homogenization and supply chain interdependencies exposed by COVID-19 and the Ukraine war revealed globalization's vulnerabilities, turning regional crises into global ones.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">세계화(globalization)</div><div class="vocab-def">국가 간 상품·자본·사람·정보의 교류가 증가하는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">문화 획일화</div><div class="vocab-def">세계화로 인해 지역 문화가 사라지고 문화가 유사해지는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">비대칭(asymmetry)</div><div class="vocab-def">두 대상이 동등하지 않고 한쪽이 더 유리한 불균형 상태</div></div>
+      <div class="vocab-item"><div class="vocab-word">공급망(supply chain)</div><div class="vocab-def">원자재 생산부터 최종 소비자 전달까지의 전체 유통 과정</div></div>
+      <div class="vocab-item"><div class="vocab-word">상호 의존성</div><div class="vocab-def">서로가 서로에게 의존하며 연결되어 있는 관계</div></div>
+      <div class="vocab-item"><div class="vocab-word">자유무역(free trade)</div><div class="vocab-def">국가 간 교역에서 관세나 규제 없이 자유롭게 거래하는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">세계화는 빈곤 감소와 경제 성장의 혜택을 주었지만, 불평등 심화·문화 획일화·공급망 취약성이라는 새로운 과제도 낳았다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 12 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">12</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">행복이란 무엇인가 — 쾌락인가 의미인가 · Happiness: Pleasure or Meaning?</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>쾌락주의(hedonism)는 즐거움의 극대화와 고통의 최소화가 행복이라고 본다. 에피쿠로스는 신체적 고통의 부재와 마음의 평화가 최고의 쾌락이라고 주장했다. 반면 에우다이모니아(eudaimonic) 행복론은 의미 있는 삶이 진정한 행복이라고 본다. 자신의 잠재력을 발휘하고, 타인에게 기여하며, 어려운 목표를 향해 나아가는 삶이 더 깊은 만족을 준다.</p><p>빅터 프랑클은 극한의 고통 속에서도 삶의 의미를 찾은 사람들이 살아남는다는 것을 강제수용소 경험으로 보여주었다. 현대 행복 심리학은 PERMA 모델을 제시한다: 긍정 감정, 참여, 관계, 의미, 성취.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Hedonism holds happiness is maximizing pleasure and minimizing pain. The eudaimonic view holds meaningful life is true happiness — fulfilling potential, contributing to others, pursuing difficult goals. Viktor Frankl demonstrated through his concentration camp experience that finding meaning in extreme suffering was the key to survival. Modern positive psychology offers the PERMA model: Positive emotions, Engagement, Relationships, Meaning, and Achievement.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">쾌락주의(hedonism)</div><div class="vocab-def">쾌락의 극대화를 삶의 목표로 삼는 철학적 입장</div></div>
+      <div class="vocab-item"><div class="vocab-word">에우다이모니아</div><div class="vocab-def">잠재력 실현과 의미 있는 삶을 통해 얻는 아리스토텔레스적 행복</div></div>
+      <div class="vocab-item"><div class="vocab-word">긍정 심리학</div><div class="vocab-def">인간의 행복과 강점을 과학적으로 연구하는 심리학 분야</div></div>
+      <div class="vocab-item"><div class="vocab-word">PERMA 모델</div><div class="vocab-def">셀리그만이 제시한 행복의 다섯 요소: 긍정감정·참여·관계·의미·성취</div></div>
+      <div class="vocab-item"><div class="vocab-word">삶의 의미</div><div class="vocab-def">자신의 삶이 가치 있고 중요하다는 주관적 경험</div></div>
+      <div class="vocab-item"><div class="vocab-word">마음의 평화</div><div class="vocab-def">걱정이나 불안 없이 고요하고 안정된 정신 상태</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">행복을 쾌락으로 보는 입장과 의미 있는 삶으로 보는 입장은 모두 중요하며, 현대 긍정 심리학은 두 관점을 통합한 PERMA 모델을 제시한다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 13 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">13</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">문화 상대주의와 보편적 인권 · Cultural Relativism vs. Universal Human Rights</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>문화 상대주의는 모든 문화가 자체적 기준에 의해 평가되어야 하며, 서구의 인권 기준을 다른 문화에 강요하는 것은 문화 제국주의라고 비판한다. 반면, 보편적 인권 관점은 인간 존엄성에 기반한 최소한의 권리는 문화를 초월하여 모든 사람에게 적용된다고 본다. UN 세계인권선언(1948)은 이 입장을 대표한다. 고문, 노예제, 집단학살은 어떤 문화적 맥락에서도 정당화될 수 없다는 것이다.</p><p>아마르티아 센은 문화 내에도 다양성과 반대 의견이 존재하며, 지배 집단이 자신의 권력을 유지하기 위해 "문화"를 내세우는 경우가 많다고 지적한다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Cultural relativism holds that all cultures must be evaluated by their own standards and that imposing Western human rights standards constitutes cultural imperialism. The universal human rights view holds that minimum rights grounded in human dignity transcend culture — the UN Universal Declaration of Human Rights (1948) represents this position: torture, slavery, and genocide cannot be justified by any cultural context. Amartya Sen notes that diversity and dissent exist within all cultures, and dominant groups often invoke "culture" to maintain power.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">문화 상대주의</div><div class="vocab-def">모든 문화는 자체 기준으로 평가되어야 한다는 입장</div></div>
+      <div class="vocab-item"><div class="vocab-word">문화 제국주의</div><div class="vocab-def">강대국의 문화적 가치를 다른 문화에 강요하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">보편적 인권</div><div class="vocab-def">문화·국가를 초월하여 모든 인간에게 적용되는 기본 권리</div></div>
+      <div class="vocab-item"><div class="vocab-word">세계인권선언(UDHR)</div><div class="vocab-def">1948년 UN이 채택한 인권에 관한 보편적 선언</div></div>
+      <div class="vocab-item"><div class="vocab-word">집단학살(genocide)</div><div class="vocab-def">특정 민족이나 집단을 의도적으로 말살하는 행위</div></div>
+      <div class="vocab-item"><div class="vocab-word">인간 존엄성</div><div class="vocab-def">인간으로서 마땅히 존중받아야 할 본질적 가치</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">문화 상대주의와 보편적 인권 사이의 논쟁에서, 문화 내 다양성과 약자의 목소리를 존중하면서도 인간 존엄성의 보편적 기준을 지켜야 한다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 14 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">14</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">시간의 본질 — 선형인가 순환인가 · The Nature of Time: Linear or Cyclical?</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>서구 기독교 전통은 창조에서 시작하여 최후 심판으로 끝나는 선형적 시간관을 갖는다. 이 관점에서 역사는 방향성이 있고, 진보와 발전이 가능하다. 근대 과학도 시간의 화살(arrow of time) — 과거에서 미래로 향하는 불가역적 방향 — 을 기반으로 한다.</p><p>인도, 불교, 고대 그리스의 시간관은 순환적이다. 힌두교의 kalpa, 불교의 윤회(samsara), 니체의 "영원 회귀" 개념은 시간이 반복된다는 세계관을 공유한다. 물리학에서 시간의 화살은 엔트로피 증가에서 비롯되지만, 양자역학에서 시간은 근본적으로 가역적이다. 시간의 방향성은 미해결 문제이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>The Western Christian tradition holds a linear view of time — from Creation to Last Judgment — where history has direction and progress. Modern science is grounded in the "arrow of time": the irreversible direction from past to future. Indian, Buddhist, and ancient Greek views of time are cyclical — Hindu kalpa, Buddhist samsara, and Nietzsche's eternal return all share a worldview of repeating time. Physics holds the arrow of time derives from increasing entropy, yet in quantum mechanics time is fundamentally reversible — a still-unsolved problem.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">시간의 화살(arrow of time)</div><div class="vocab-def">시간이 과거에서 미래로 흐르는 불가역적 방향성</div></div>
+      <div class="vocab-item"><div class="vocab-word">영원 회귀(eternal return)</div><div class="vocab-def">우주의 모든 사건이 무한히 반복된다는 개념</div></div>
+      <div class="vocab-item"><div class="vocab-word">윤회(samsara)</div><div class="vocab-def">불교에서 죽음과 재탄생이 반복되는 순환</div></div>
+      <div class="vocab-item"><div class="vocab-word">엔트로피(entropy)</div><div class="vocab-def">계의 무질서도를 나타내는 물리량으로, 시간이 지남에 따라 증가함</div></div>
+      <div class="vocab-item"><div class="vocab-word">불가역적(irreversible)</div><div class="vocab-def">한번 일어나면 되돌릴 수 없는 성질</div></div>
+      <div class="vocab-item"><div class="vocab-word">선형적 시간관</div><div class="vocab-def">시간이 과거에서 미래로 한 방향으로 흐른다는 관점</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">시간을 선형으로 보는 서구적 관점과 순환으로 보는 동양적 관점은 각기 다른 세계관을 반영하며, 물리학도 시간의 본질에 관한 미해결 문제를 안고 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 15 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">15</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">도덕은 상대적인가 절대적인가 · Is Morality Relative or Absolute?</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>도덕 상대주의는 옳고 그름이 문화, 사회, 개인에 따라 다르다고 주장한다. 역사적으로 노예제가 합법이었고, 지금도 일부다처제가 허용되는 문화가 있다. 도덕 절대주의는 시공간을 초월하여 적용되는 도덕적 진리가 존재한다고 주장한다. 칸트의 정언 명령이 그 예이다. 고문은 어떤 문화에서도 옳지 않다는 주장처럼, 일부 도덕적 판단은 예외를 허용하지 않는다.</p><p>도덕 자연주의는 진화 과정에서 발달한 공감, 공정성 감각, 협력이 도덕의 자연적 토대라고 본다. 도덕 상대주의가 허용하는 경계와 도덕 절대주의가 고수하는 핵심 원칙 사이에서 균형을 찾는 것이 현대 윤리학의 과제이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Moral relativism holds that right and wrong vary by culture, society, and individual — slavery was historically legal; polygamy is still accepted in some cultures. Moral absolutism holds that moral truths transcend time and space — Kant's Categorical Imperative holds torture is wrong in any culture. Moral naturalism argues that empathy, fairness, and cooperation evolved as natural foundations of morality. Finding balance between relativism's allowances and absolutism's core principles is modern ethics' challenge.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">도덕 상대주의</div><div class="vocab-def">도덕적 옳고 그름이 문화나 개인에 따라 다르다는 입장</div></div>
+      <div class="vocab-item"><div class="vocab-word">도덕 절대주의</div><div class="vocab-def">시공간을 초월하여 적용되는 보편적 도덕 진리가 있다는 입장</div></div>
+      <div class="vocab-item"><div class="vocab-word">도덕 자연주의</div><div class="vocab-def">도덕적 진리를 과학적·자연적 방법으로 발견할 수 있다는 입장</div></div>
+      <div class="vocab-item"><div class="vocab-word">사회적 구성물</div><div class="vocab-def">자연적·불변적 실재가 아닌 사회가 만들어낸 개념이나 제도</div></div>
+      <div class="vocab-item"><div class="vocab-word">진화 윤리학</div><div class="vocab-def">진화 과정에서 발달한 행동 성향을 도덕의 토대로 보는 접근</div></div>
+      <div class="vocab-item"><div class="vocab-word">공정성 감각</div><div class="vocab-def">공평하고 올바른 것을 직관적으로 인식하는 능력</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">도덕이 상대적인지 절대적인지의 논쟁에서, 문화적 다양성을 인정하면서도 고문과 같은 극한 사례에서 도덕적 절대 기준을 포기하기 어렵다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 16 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">16</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">소비 사회와 물질주의 비판 · Consumer Society and Materialism</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>소비 사회는 상품의 구매와 소비가 사회적 정체성과 삶의 의미를 결정하는 사회이다. 소비자의 선택이 자원 배분을 결정한다는 점에서 민주적이다. 그러나 프랑크푸르트 학파(Adorno, Marcuse)는 문화 산업이 대중을 순응적으로 만들며, 진정한 욕구와 조작된 욕구를 구별하기 어렵게 만든다고 비판했다.</p><p>생태학적 관점에서도 끝없는 소비 확대는 지구 한계(planetary boundaries)를 넘어선다. "충분함의 경제학(economics of enough)"은 무한 성장 대신 지속 가능한 번영을 추구한다. 더 많이 갖는 것이 아닌 더 잘 사는 것이 목표가 되어야 한다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>A consumer society determines social identity and life's meaning through purchasing and consumption. The Frankfurt School (Adorno, Marcuse) criticized the culture industry for making the masses conformist and making genuine and manufactured desires indistinguishable. Ecologically, endless consumption expansion transgresses planetary boundaries. The "economics of enough" pursues sustainable prosperity instead of infinite growth. The goal should be living well, not having more.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">소비 사회</div><div class="vocab-def">소비가 사회적 정체성과 삶의 의미를 결정하는 사회</div></div>
+      <div class="vocab-item"><div class="vocab-word">문화 산업</div><div class="vocab-def">프랑크푸르트 학파의 개념: 대중문화가 상품화되어 비판적 사고를 약화시키는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">지구 한계(planetary boundaries)</div><div class="vocab-def">지구 시스템이 안정적으로 유지될 수 있는 환경적 한계</div></div>
+      <div class="vocab-item"><div class="vocab-word">물질주의(materialism)</div><div class="vocab-def">물질적 소유와 부가 행복과 성공의 핵심이라는 가치관</div></div>
+      <div class="vocab-item"><div class="vocab-word">순응적(conformist)</div><div class="vocab-def">사회적 규범이나 기대에 저항 없이 따르는</div></div>
+      <div class="vocab-item"><div class="vocab-word">지속 가능한 번영</div><div class="vocab-def">미래 세대를 위한 자원을 보존하면서 현재의 삶의 질도 높이는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">소비 사회는 경제 성장과 생활 수준 향상에 기여하지만, 비판적 사고 약화·생태 한계 초과의 문제를 낳으며 '충분함의 경제학'이 대안으로 제시된다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 17 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">17</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">신뢰와 사회 자본 · Trust and Social Capital</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>사회 자본(social capital)은 개인 간, 집단 간 협력을 가능하게 하는 신뢰, 규범, 네트워크의 총체이다. 로버트 퍼트남은 사회 자본이 높은 지역이 경제적으로도 더 번영한다는 것을 보여주었다. 그러나 사회 자본에도 어두운 면이 있다. "결속형 사회 자본"은 같은 집단 내 유대를 강화하지만 외부 집단에 대한 배타성을 높인다. 마피아, 부족주의도 사회 자본의 일종이다.</p><p>디지털 시대에 신뢰의 구조가 변화하고 있다. 에어비앤비, 우버 같은 플랫폼은 낯선 사람들 사이의 새로운 신뢰 메커니즘을 만들었다. 그러나 소셜 미디어의 에코 챔버는 사회 전체의 신뢰를 약화시키고 있다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Social capital — the totality of trust, norms, and networks enabling cooperation — is associated with economic prosperity. Yet social capital has a dark side: "bonding social capital" strengthens in-group ties but increases exclusivity toward outsiders — mafias and tribalism are also forms of social capital. "Bridging social capital" is a more inclusive form. In the digital age, platforms like Airbnb and Uber create new trust mechanisms, while social media echo chambers erode societal trust.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">사회 자본(social capital)</div><div class="vocab-def">사회 구성원들의 협력을 가능하게 하는 신뢰·규범·네트워크의 총체</div></div>
+      <div class="vocab-item"><div class="vocab-word">결속형 사회 자본</div><div class="vocab-def">같은 집단 내부의 강한 유대를 형성하는 사회 자본</div></div>
+      <div class="vocab-item"><div class="vocab-word">연계형 사회 자본</div><div class="vocab-def">서로 다른 집단을 연결하는 포용적 형태의 사회 자본</div></div>
+      <div class="vocab-item"><div class="vocab-word">거래 비용(transaction cost)</div><div class="vocab-def">경제 활동에서 거래를 실행하는 데 드는 시간·돈·노력</div></div>
+      <div class="vocab-item"><div class="vocab-word">배타성(exclusivity)</div><div class="vocab-def">특정 집단에 속하지 않는 사람들을 배제하는 성질</div></div>
+      <div class="vocab-item"><div class="vocab-word">부족주의(tribalism)</div><div class="vocab-def">자신이 속한 집단에만 충성하고 다른 집단을 적대시하는 태도</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">사회 자본은 경제적 번영과 협력을 가능하게 하지만, 집단 내 결속이 배타성으로 이어질 수 있으며 디지털 시대에 신뢰의 구조도 변화하고 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 18 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">18</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">천재는 타고나는가 길러지는가 · Nature vs. Nurture in Genius</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>유전적 결정론자들은 지능, 창의성, 특별한 재능이 주로 유전자에 의해 결정된다고 본다. 쌍둥이 연구는 일란성 쌍둥이가 서로 다른 환경에서 자라도 IQ가 유사함을 보여준다. 반면, 말콤 글래드웰은 『아웃라이어』에서 "1만 시간의 법칙"을 주장한다. 탁월함은 재능이 아닌 특별한 기회와 집중적 연습의 결과라는 것이다.</p><p>현대 유전학과 후성유전학(epigenetics)은 이분법을 극복한다. 유전자는 환경과 상호작용하며 발현된다. 재능과 노력, 기회가 모두 만날 때 천재가 탄생한다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Genetic determinists hold that intelligence and talents are primarily determined by genes — supported by twin studies showing similar IQs in identical twins raised apart. Gladwell's Outliers argues for the "10,000-hour rule": excellence results not from innate talent but from exceptional opportunities and intensive practice. Modern genetics and epigenetics transcend this dichotomy: genes are expressed through interaction with environment. Genius is born when talent, effort, and opportunity all converge.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">천성 대 양육(nature vs. nurture)</div><div class="vocab-def">인간의 특성이 유전에 의한 것인지 환경에 의한 것인지의 논쟁</div></div>
+      <div class="vocab-item"><div class="vocab-word">일란성 쌍둥이</div><div class="vocab-def">동일한 유전자를 가진 쌍둥이, 유전 연구의 주요 대상</div></div>
+      <div class="vocab-item"><div class="vocab-word">1만 시간의 법칙</div><div class="vocab-def">어떤 분야에서 전문가가 되려면 약 1만 시간의 의도적 연습이 필요하다는 개념</div></div>
+      <div class="vocab-item"><div class="vocab-word">후성유전학(epigenetics)</div><div class="vocab-def">DNA 서열 변화 없이 유전자 발현이 환경에 의해 조절되는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">유전적 결정론</div><div class="vocab-def">인간의 특성이 주로 유전자에 의해 결정된다는 입장</div></div>
+      <div class="vocab-item"><div class="vocab-word">의도적 연습</div><div class="vocab-def">약점을 집중적으로 개선하기 위한 목표 지향적 연습</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">천재가 타고나는지 길러지는지의 논쟁은 후성유전학을 통해 극복되며, 재능·환경·노력·기회가 모두 만날 때 비범함이 발현된다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 19 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">19</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">법과 도덕의 관계 · The Relationship Between Law and Morality</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>자연법론은 진정한 법은 도덕과 일치해야 하며, 도덕에 반하는 법은 법으로서의 효력이 없다고 주장한다. "부정의한 법은 법이 아니다(Lex iniusta non est lex)"는 이 전통의 핵심 명제이다. 반면 법실증주의(켈젠, 하트)는 법의 효력은 도덕적 내용이 아니라 올바른 절차에 따라 만들어졌는지에 달려 있다고 본다.</p><p>나치 독일의 법은 이 논쟁을 불러일으켰다. "도덕에 반하는 법을 따른 것은 면죄되지 않는다"는 자연법론적 판단이 뉘른베르크 재판의 기초가 되었다. 법과 도덕의 긴장은 민주주의 사회에서 지속적 협상의 주제이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Natural law theory holds that true law must conform to morality — "Lex iniusta non est lex" ("An unjust law is no law at all"). Legal positivism (Kelsen, Hart) holds law's validity depends on procedural correctness, not moral content. Nazi Germany revived this debate: the Nuremberg trials were grounded in the natural law judgment that following laws contrary to morality is not excused. The tension between law and morality is a subject of ongoing negotiation in democratic societies.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">자연법론(natural law theory)</div><div class="vocab-def">도덕에 반하는 법은 법적 효력이 없다는 이론</div></div>
+      <div class="vocab-item"><div class="vocab-word">법실증주의(legal positivism)</div><div class="vocab-def">법의 효력은 도덕과 무관하게 절차적 정당성에서 나온다는 이론</div></div>
+      <div class="vocab-item"><div class="vocab-word">뉘른베르크 재판</div><div class="vocab-def">2차 세계대전 후 나치 전범을 재판한 국제 군사 재판</div></div>
+      <div class="vocab-item"><div class="vocab-word">자의적(arbitrary)</div><div class="vocab-def">일정한 기준 없이 개인의 판단대로 이루어지는</div></div>
+      <div class="vocab-item"><div class="vocab-word">절차적 정당성</div><div class="vocab-def">올바른 과정과 절차를 거쳐 만들어진 것의 합법성</div></div>
+      <div class="vocab-item"><div class="vocab-word">부정의한 법</div><div class="vocab-def">도덕적으로 옳지 않은 내용을 담고 있는 법</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">법과 도덕의 관계를 둘러싼 자연법론과 법실증주의의 논쟁은 나치 독일 사례를 통해 극명하게 드러나며, 민주주의에서 지속적 협상이 필요한 주제이다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 20 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">20</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">진화와 목적론 — 자연에 목적이 있는가 · Evolution and Teleology</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>목적론은 자연과 생명에 방향성과 목적이 있다고 보는 관점이다. 아리스토텔레스는 도토리의 목적(telos)이 참나무가 되는 것이듯, 모든 사물은 그 본성에 내재한 목적을 향해 발전한다고 보았다. 다윈의 진화론은 이 목적론에 근본적 도전을 제기했다. 자연 선택은 목적 없는 무작위 변이와 환경적 압력의 결과이다.</p><p>복잡계 이론과 자기 조직화(self-organization) 개념은 목적론 없이도 질서와 방향성이 출현할 수 있음을 보여준다. 창발(emergence) — 구성 요소들에는 없는 속성이 전체 시스템에 나타나는 현상 — 은 자연에 목적 없이 복잡성이 자발적으로 발생함을 보여준다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Teleology holds that nature and life have direction and purpose — Aristotle held that everything develops toward its intrinsic purpose (telos). Darwin's theory posed a fundamental challenge: natural selection is the result of purposeless random mutation and environmental pressure. Complex systems theory and self-organization show that order and directionality can emerge without teleology. Emergence — properties appearing in the whole system absent from its components — demonstrates that complexity arises spontaneously in nature without purpose.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">목적론(teleology)</div><div class="vocab-def">자연과 존재에 내재한 목적이나 방향성을 탐구하는 철학적 관점</div></div>
+      <div class="vocab-item"><div class="vocab-word">자연 선택(natural selection)</div><div class="vocab-def">환경에 더 잘 적응한 개체가 더 많은 후손을 남기는 진화 메커니즘</div></div>
+      <div class="vocab-item"><div class="vocab-word">무작위 변이(random mutation)</div><div class="vocab-def">유전자의 우연한 변화로 생겨나는 유전적 다양성</div></div>
+      <div class="vocab-item"><div class="vocab-word">자기 조직화</div><div class="vocab-def">외부 설계 없이 시스템 내부에서 질서가 자발적으로 형성되는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">창발(emergence)</div><div class="vocab-def">구성 요소에는 없는 새로운 속성이 전체 시스템에 나타나는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">복잡계(complex systems)</div><div class="vocab-def">많은 구성 요소의 상호작용으로 예측 불가능한 행동을 보이는 시스템</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">자연에 목적이 있다는 목적론은 다윈의 진화론에 의해 도전받았으며, 창발과 자기 조직화는 목적 없이도 자연에 복잡한 질서가 출현함을 보여준다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 21 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">21</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">민주주의의 위기와 가능성 · The Crisis and Possibilities of Democracy</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>민주주의는 20세기에 전 세계로 확산되었지만, 21세기 들어 역행(democratic backsliding) 현상이 나타나고 있다. 헝가리, 폴란드, 터키, 브라질 등에서 선출된 지도자들이 민주주의 제도를 점진적으로 약화시키는 "선출된 독재자" 현상이 관찰된다. 그 원인으로는 경제적 불평등 심화, 소셜 미디어를 통한 허위 정보 확산, 포퓰리즘의 호소력 등이 지목된다.</p><p>그러나 민주주의의 복원력(resilience)도 주목된다. 숙의 민주주의(deliberative democracy) 같은 혁신적 제도 실험도 활발하다. 민주주의는 완성된 제도가 아니라 끊임없이 보수해야 하는 과정이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Democracy spread globally in the 20th century, but the 21st century has brought democratic backsliding. "Elected autocrats" in Hungary, Poland, Turkey, and Brazil progressively weakened democratic institutions. Causes include deepening inequality, misinformation through social media, and populism's appeal. Yet democratic resilience also commands attention — innovative institutional experiments like deliberative democracy are flourishing. Democracy is not a completed institution but a process requiring constant renewal.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">민주주의 역행</div><div class="vocab-def">민주주의 제도와 규범이 점진적으로 약화되는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">선출된 독재자</div><div class="vocab-def">민주적으로 선출되었지만 권위주의적으로 통치하는 지도자</div></div>
+      <div class="vocab-item"><div class="vocab-word">포퓰리즘(populism)</div><div class="vocab-def">엘리트에 맞서 '순수한 인민'을 대변한다고 주장하는 정치 스타일</div></div>
+      <div class="vocab-item"><div class="vocab-word">숙의 민주주의</div><div class="vocab-def">다양한 의견을 충분히 논의하고 합의하는 과정을 중시하는 민주주의</div></div>
+      <div class="vocab-item"><div class="vocab-word">복원력(resilience)</div><div class="vocab-def">위기에 직면했을 때 회복하고 적응하는 능력</div></div>
+      <div class="vocab-item"><div class="vocab-word">시민 사회(civil society)</div><div class="vocab-def">국가와 시장 외부에서 시민들이 자발적으로 조직하는 영역</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">21세기 민주주의 역행 현상은 불평등·허위 정보·포퓰리즘에서 비롯되며, 민주주의는 완성된 제도가 아닌 끊임없이 갱신되어야 하는 과정임을 인식해야 한다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 22 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">22</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">공정한 분배 — 평등인가 형평인가 · Fair Distribution: Equality or Equity?</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>분배 정의를 둘러싼 핵심 논쟁은 "평등(equality)"과 "형평(equity)"의 차이이다. 평등은 모든 사람에게 동일한 자원을 나눠주는 것이고, 형평은 각자의 필요와 상황에 맞게 다르게 나눠주는 것이다. 자유주의 평등론자(롤스)는 기회의 평등이 핵심이라고 본다. 능력주의는 기여에 따른 보상이 공정하다고 주장한다. 그러나 마이클 샌델은 능력주의가 승자의 오만과 패자의 굴욕을 낳는다고 비판했다.</p><p>역량 접근법(capabilities approach, 센, 누스바움)은 각자가 번영하는 삶을 살기 위해 필요한 최소한의 역량을 보장하는 것이 분배 정의의 핵심이라고 본다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>The core debate in distributive justice is equality vs. equity: equality distributes the same to everyone; equity distributes differently according to each person's needs. Rawls's liberal egalitarianism centers on equality of opportunity. Meritocracy argues rewards should be proportional to contribution, yet Sandel criticizes it for producing winners' arrogance and losers' humiliation. The capabilities approach (Sen, Nussbaum) holds that ensuring each person the minimum capabilities needed for a flourishing life is the core of distributive justice.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">평등(equality)</div><div class="vocab-def">모든 사람에게 동일한 자원이나 기회를 제공하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">형평(equity)</div><div class="vocab-def">각자의 필요와 상황에 맞게 다르게 자원을 배분하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">능력주의(meritocracy)</div><div class="vocab-def">능력과 노력에 따라 보상과 지위가 결정된다는 원칙</div></div>
+      <div class="vocab-item"><div class="vocab-word">역량 접근법</div><div class="vocab-def">인간의 번영을 위해 보장되어야 할 핵심 역량을 기준으로 삼는 분배 정의론</div></div>
+      <div class="vocab-item"><div class="vocab-word">분배 정의</div><div class="vocab-def">사회의 자원과 혜택을 어떻게 나누는 것이 공정한지에 관한 원칙</div></div>
+      <div class="vocab-item"><div class="vocab-word">기회의 평등</div><div class="vocab-def">모든 사람이 동등한 출발선에서 경쟁할 수 있는 조건</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">분배 정의를 둘러싼 평등·형평·능력주의·역량 접근법의 논쟁은 공정한 사회의 기준을 어디에 두느냐는 근본적인 정치철학 문제이다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 23 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">23</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">미디어 리터러시와 정보 민주주의 · Media Literacy and Information Democracy</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>인터넷과 소셜 미디어는 정보 민주화를 이루었다. 누구나 정보를 생산하고 공유할 수 있게 되었으며, 전통적 게이트키퍼의 독점적 권력이 약화되었다. 그러나 정보의 민주화는 동시에 허위 정보, 음모론, 선동의 민주화이기도 했다. "탈진실(post-truth)" 시대에 사실이 아닌 감정에 호소하는 정보가 더 널리 퍼진다.</p><p>미디어 리터러시 교육이 그 어느 때보다 중요해졌다. 핀란드는 세계에서 허위 정보에 가장 저항력이 강한 나라 중 하나인데, 이는 초등학교부터 체계적인 미디어 리터러시 교육을 시행한 결과로 알려졌다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>The internet achieved democratization of information, weakening traditional gatekeepers' monopoly. Yet this simultaneously democratized misinformation, conspiracy theories, and incitement. In the "post-truth" era, information appealing to emotion rather than fact spreads more widely. Social media algorithms amplify anger-provoking content. Media literacy has never been more important. Finland is among the world's most misinformation-resistant nations, attributed to systematic media literacy education from elementary school.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">게이트키퍼(gatekeeper)</div><div class="vocab-def">어떤 정보가 대중에게 전달될지 결정하는 역할을 하는 기관이나 개인</div></div>
+      <div class="vocab-item"><div class="vocab-word">탈진실(post-truth)</div><div class="vocab-def">객관적 사실보다 감정적 호소가 여론 형성에 더 큰 영향을 미치는 상황</div></div>
+      <div class="vocab-item"><div class="vocab-word">음모론(conspiracy theory)</div><div class="vocab-def">특정 집단이 비밀리에 사회를 통제한다는 근거 없는 주장</div></div>
+      <div class="vocab-item"><div class="vocab-word">미디어 리터러시</div><div class="vocab-def">미디어 정보를 비판적으로 분석하고 평가하는 능력</div></div>
+      <div class="vocab-item"><div class="vocab-word">선동(incitement)</div><div class="vocab-def">사람들을 자극하여 폭력이나 갈등을 부추기는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">정보 민주화</div><div class="vocab-def">정보 생산과 유통이 소수의 권력에서 벗어나 모든 이에게 열리는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">인터넷은 정보 민주화를 이루었지만 동시에 허위 정보의 확산도 가져왔으며, 미디어 리터러시 교육이 탈진실 시대의 핵심 대응 전략이다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 24 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">24</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">동물의 도덕적 지위 · The Moral Status of Animals</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>전통적으로 도덕적 지위는 이성적 능력을 기준으로 했다. 칸트는 동물이 이성이 없으므로 수단으로 취급될 수 있다고 보았다. 피터 싱어는 이성 대신 고통(suffering)을 도덕적 고려의 기준으로 제시했다. "고통을 느낄 수 있는 능력(sentience)"이 기준이라면, 고통을 느끼는 모든 동물은 동등한 이익 고려를 받아야 한다. 이 관점에서 공장식 축산은 막대한 규모의 고통을 유발하는 심각한 도덕적 문제이다.</p><p>신경과학의 발전은 포유류, 조류뿐만 아니라 어류와 두족류에도 의식과 통증 인식이 있음을 보여주고 있다. 동물의 도덕적 지위에 대한 논의는 AI 존재에 대한 도덕적 지위 논쟁과도 연결된다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Traditionally, moral status was based on rational capacity. Kant held animals can be treated as means. Singer proposed suffering as the criterion: if "sentience" is the standard, all sentient animals deserve equal consideration of interests. From this perspective, factory farming is a serious moral problem causing massive suffering. Neuroscience shows consciousness and pain perception exist not only in mammals and birds but also in fish and cephalopods. The debate over animals' moral status connects to debates over AI's moral status.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">도덕적 지위(moral status)</div><div class="vocab-def">도덕적 고려와 보호를 받을 자격이 있는 존재로 인정받는 지위</div></div>
+      <div class="vocab-item"><div class="vocab-word">감각 능력(sentience)</div><div class="vocab-def">쾌락과 고통을 경험할 수 있는 능력</div></div>
+      <div class="vocab-item"><div class="vocab-word">삶의 주체(subject-of-a-life)</div><div class="vocab-def">자신의 삶을 살아가는 개별적 경험 주체로서 권리를 가진다는 리건의 개념</div></div>
+      <div class="vocab-item"><div class="vocab-word">공장식 축산</div><div class="vocab-def">많은 가축을 좁은 공간에서 효율적으로 기르는 산업적 농업 방식</div></div>
+      <div class="vocab-item"><div class="vocab-word">이익 고려</div><div class="vocab-def">어떤 존재의 욕구와 필요를 도덕적 판단에서 동등하게 반영하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">두족류(cephalopods)</div><div class="vocab-def">문어, 오징어 등 지능이 높은 연체동물</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">동물의 도덕적 지위에 관한 논쟁에서 '고통'과 '감각 능력'이 새로운 기준으로 부상하며, 동물 복지와 권리에 대한 도덕적 책임이 확대되고 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 25 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">25</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">노동의 의미와 자동화 시대 · The Meaning of Work in the Age of Automation</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>인류에게 노동은 단순한 생계 수단 이상의 의미를 가져왔다. 아렌트는 "노동", "작업", "행위"를 구분하며, 작품을 만들고 공공 영역에서 행위할 때 인간다운 삶이 실현된다고 보았다. AI와 자동화는 이 노동의 의미에 근본적 도전을 제기한다. 많은 직업이 사라지고 새로운 직업이 생겨나지만, 그 속도와 규모가 전례 없다.</p><p>낙관론자들은 자동화가 인간을 반복적 노동에서 해방시켜 더 창의적이고 의미 있는 활동에 집중할 수 있게 한다고 본다. 비관론자들은 노동 없는 삶이 목적 상실, 사회적 고립, 정체성 위기로 이어질 수 있다고 우려한다. 봉사·돌봄·창조·시민 참여에서 새로운 의미를 찾는 것이 시대의 과제이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Work has carried meaning for humanity beyond mere livelihood. Arendt distinguished "labor," "work," and "action," arguing that truly human life is realized when humans make things and act in the public realm. AI and automation pose a fundamental challenge: many jobs disappearing, new ones emerging, at unprecedented speed. Optimists argue automation liberates humans from repetitive labor for more creative activities; pessimists fear life without work leads to loss of purpose and identity crisis. Finding new meaning in service, care, creation, and civic participation is the challenge of the age.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">노동의 의미</div><div class="vocab-def">일이 단순한 생계를 넘어 개인과 사회에 주는 목적과 가치</div></div>
+      <div class="vocab-item"><div class="vocab-word">무노동 사회(post-work society)</div><div class="vocab-def">자동화로 인해 대부분의 사람이 전통적 의미의 일을 하지 않는 사회</div></div>
+      <div class="vocab-item"><div class="vocab-word">자아 정체성</div><div class="vocab-def">자신이 누구인지에 대한 지속적이고 일관된 감각</div></div>
+      <div class="vocab-item"><div class="vocab-word">시민 참여(civic participation)</div><div class="vocab-def">공동체의 의사 결정과 사회 활동에 적극적으로 참여하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">목적 상실(loss of purpose)</div><div class="vocab-def">삶의 방향과 의미를 찾지 못하는 상태</div></div>
+      <div class="vocab-item"><div class="vocab-word">반복적 노동</div><div class="vocab-def">창의성이나 판단이 필요 없이 같은 행동을 반복하는 일</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">자동화 시대에 노동의 의미가 위협받으면서, 인류는 봉사·돌봄·창조·시민 참여 속에서 새로운 삶의 의미와 목적을 찾아야 하는 과제에 직면한다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 26 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">26</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">프라이버시의 역설 — 편의를 위한 자발적 감시 · The Privacy Paradox</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>현대인은 스스로 감시를 선택한다. 스마트폰, 소셜 미디어를 통해 우리는 위치, 건강 데이터, 취향을 자발적으로 기업과 정부에 제공한다. 이를 "프라이버시의 역설"이라 한다. 사람들은 프라이버시를 중요하다고 말하지만, 편의를 위해 기꺼이 포기한다.</p><p>감시 자본주의(쇼샤나 주보프)는 빅테크 기업들이 인간 경험의 잉여 데이터를 원료로 삼아 행동 예측 제품을 만들고 판매한다고 분석한다. 개인은 자신의 데이터가 어떻게 사용되는지 충분히 이해하지 못한 상태에서 동의한다. 동의가 실질적으로 자유롭지 않은 것이다. 프라이버시는 민주주의의 조건이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Modern people voluntarily choose surveillance through smartphones and social media — the "privacy paradox": people say privacy matters but willingly surrender it for convenience. Surveillance capitalism (Shoshana Zuboff) analyzes how big tech takes surplus human experience as raw material to produce behavioral prediction products. Individuals consent without fully understanding how their data will be used — consent is not genuinely free. Privacy is a condition of democracy.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">프라이버시의 역설</div><div class="vocab-def">프라이버시를 중요하다 말하면서도 편의를 위해 자발적으로 포기하는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">감시 자본주의</div><div class="vocab-def">인간 행동 데이터를 수집·분석해 수익을 창출하는 새로운 경제 논리</div></div>
+      <div class="vocab-item"><div class="vocab-word">행동 예측</div><div class="vocab-def">데이터 분석을 통해 개인의 미래 행동을 예측하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">잉여 데이터</div><div class="vocab-def">서비스 제공에 필요한 것 이상으로 수집되는 과잉 데이터</div></div>
+      <div class="vocab-item"><div class="vocab-word">자발적 동의</div><div class="vocab-def">내용을 충분히 이해한 상태에서 자유롭게 동의하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">데이터 주권</div><div class="vocab-def">개인이 자신의 데이터를 완전히 통제할 수 있는 권리</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">프라이버시의 역설은 편의를 위해 자발적으로 감시를 수용하는 현대인의 행동을 드러내며, 감시 자본주의는 이 데이터를 이윤화하여 민주주의를 위협한다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 27 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">27</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">적극적 우대 조치 — 역차별인가 교정 정의인가 · Affirmative Action</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>적극적 우대 조치는 역사적으로 차별받아온 집단에게 교육·취업에서 우선권을 주는 정책이다. 지지자들은 과거의 구조적 불평등이 현재의 기회 불균형을 낳았으며 교정이 필요하다고 주장한다. 반대론자들은 이것이 능력주의 원칙에 반하는 역차별이며, 낙인 효과(stigma effect)를 유발한다고 비판한다.</p><p>2023년, 미국 연방대법원은 하버드대와 노스캐롤라이나대의 인종 고려 입학 정책이 위헌이라고 판결했다. 형식적 평등(모든 사람에게 동일한 규칙)과 실질적 평등(결과의 불평등을 줄이기 위한 차별화 대우) 중 어느 것이 진정한 정의인가?</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Affirmative action gives priority to historically discriminated groups. Supporters argue structural historical inequality requires active correction; opponents call it reverse discrimination violating meritocracy and creating stigma effects. In 2023, the US Supreme Court ruled race-conscious admissions at Harvard and UNC unconstitutional. The core question: which constitutes true justice — formal equality (same rules for all) or substantive equality (differentiated treatment to reduce outcome inequality)?</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">적극적 우대 조치</div><div class="vocab-def">역사적 차별을 교정하기 위해 소수 집단에게 우선권을 주는 정책</div></div>
+      <div class="vocab-item"><div class="vocab-word">역차별(reverse discrimination)</div><div class="vocab-def">우대 정책으로 인해 다수 집단이 오히려 불이익을 받는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">교정 정의(corrective justice)</div><div class="vocab-def">과거의 잘못이나 불평등을 현재의 조치로 바로잡는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">낙인 효과(stigma effect)</div><div class="vocab-def">수혜자가 제도 덕분에 선발되었다는 부정적 인식을 받는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">형식적 평등</div><div class="vocab-def">모든 사람에게 동일한 규칙을 적용하는 절차적 평등</div></div>
+      <div class="vocab-item"><div class="vocab-word">실질적 평등</div><div class="vocab-def">결과의 불평등을 없애기 위한 차별화된 대우를 포함하는 평등</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">적극적 우대 조치는 역사적 불평등을 교정하려는 시도이지만 역차별 논란을 낳으며, 형식적 평등과 실질적 평등 중 어느 것이 진정한 정의인지 묻는다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 28 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">28</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">음악과 수학 — 예술과 과학의 경계 · Music and Mathematics</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>고대 그리스 피타고라스는 음악과 수학이 같은 구조를 공유한다는 것을 발견했다. 음정의 비율, 화음의 규칙, 리듬의 패턴은 수학적 관계로 기술될 수 있다. 바흐의 푸가는 수학적 대위법의 정점으로 평가받는다. 그러나 음악이 순전히 수학적이라면 왜 일부 음악은 감동을 주고 일부는 그렇지 않은가? 감정, 표현, 해석, 문화적 맥락은 수학적 구조로 환원되지 않는다.</p><p>이 논쟁은 더 넓은 질문으로 이어진다. 아름다움은 객관적인가 주관적인가? 황금비가 예술적 아름다움과 관련된다는 주장은 수학과 미학의 연결을 암시한다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Pythagoras discovered music and mathematics share the same structure. Bach's fugues are the pinnacle of mathematical counterpoint. Yet if music were purely mathematical, why do some pieces move us and others do not? Emotion, expression, interpretation, and cultural context cannot be reduced to mathematical structure. This opens broader questions: Is beauty objective or subjective? The golden ratio's claimed link to aesthetic beauty suggests a connection between mathematics and aesthetics.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">대위법(counterpoint)</div><div class="vocab-def">두 개 이상의 독립된 선율을 조화롭게 결합하는 음악 기법</div></div>
+      <div class="vocab-item"><div class="vocab-word">황금비(golden ratio)</div><div class="vocab-def">약 1:1.618의 비율로 자연과 예술에서 아름다움과 관련된다고 여겨지는 수</div></div>
+      <div class="vocab-item"><div class="vocab-word">미학(aesthetics)</div><div class="vocab-def">아름다움과 예술의 본질을 탐구하는 철학의 한 분야</div></div>
+      <div class="vocab-item"><div class="vocab-word">환원(reduction)</div><div class="vocab-def">복잡한 현상을 더 단순한 요소나 원리로 설명하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">음정(interval)</div><div class="vocab-def">두 음 사이의 높낮이 차이</div></div>
+      <div class="vocab-item"><div class="vocab-word">푸가(fugue)</div><div class="vocab-def">하나의 주제가 여러 성부에서 모방되며 전개되는 음악 형식</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">음악과 수학의 깊은 연관성은 부정할 수 없지만, 음악의 감동과 아름다움은 수학적 구조만으로 환원되지 않으며 예술과 과학의 경계를 탐구하게 한다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 29 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">29</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">기억의 신뢰성 · The Reliability of Memory</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>우리는 흔히 기억을 비디오 녹화처럼 정확한 것으로 여긴다. 그러나 인지심리학 연구는 기억이 본질적으로 재구성적(reconstructive)임을 보여준다. 기억을 떠올릴 때마다 우리는 현재의 지식, 감정, 기대에 맞게 새로 구성한다. 엘리자베스 로프터스의 연구는 암시나 잘못된 정보만으로 허위 기억이 형성될 수 있음을 보여준다.</p><p>미국에서 DNA 증거로 무죄가 밝혀진 오판 사례의 70% 이상이 목격자 증언 오류에서 비롯됐다. 기억의 불완전성은 법정 증언, 역사 기록의 신뢰성에 근본적 질문을 제기한다. 그러나 기억의 사회적 기능 — 정체성, 공동체, 역사 보존 — 은 완전한 정확성보다 더 중요할 수 있다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>We treat memory as accurate as video recording. Yet cognitive psychology shows memory is fundamentally reconstructive — each recall is a new construction. Loftus's research demonstrated that false memories can be implanted through mere suggestion. Over 70% of wrongful convictions overturned by DNA evidence in the US stemmed from eyewitness testimony errors. Memory's imperfection raises fundamental questions about the reliability of testimony and historical records. Yet memory's social functions — identity, community, history — may matter more than perfect accuracy.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">재구성적 기억</div><div class="vocab-def">기억이 원본 재생이 아닌 현재 맥락에 맞게 새로 구성되는 성질</div></div>
+      <div class="vocab-item"><div class="vocab-word">허위 기억(false memory)</div><div class="vocab-def">실제로 일어나지 않은 사건을 경험했다고 확신하는 기억</div></div>
+      <div class="vocab-item"><div class="vocab-word">목격자 증언</div><div class="vocab-def">사건을 직접 목격한 사람의 법정 진술</div></div>
+      <div class="vocab-item"><div class="vocab-word">섬광기억(flashbulb memory)</div><div class="vocab-def">강렬한 감정적 사건과 관련된 선명하고 오래 지속되는 기억</div></div>
+      <div class="vocab-item"><div class="vocab-word">암시(suggestion)</div><div class="vocab-def">직접 말하지 않고 간접적으로 생각이나 기억에 영향을 주는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">오판(wrongful conviction)</div><div class="vocab-def">무고한 사람이 유죄 판결을 받는 사법 오류</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">기억은 정확한 재생이 아닌 재구성 과정이며 허위 기억의 위험이 있지만, 기억의 사회적·정체성적 기능은 완전한 정확성보다 더 중요할 수 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 30 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">30</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">공유지의 비극과 협력의 가능성 · The Tragedy of the Commons</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>1968년 개릿 하딘은 "공유지의 비극"을 제시했다. 모두가 이용할 수 있는 공유 자원에서 각 개인은 자신의 이익을 극대화하려 하기 때문에, 집합적으로는 자원이 고갈된다. 하딘의 해결책은 사유화 또는 국가 규제였다.</p><p>그러나 엘리너 오스트롬은 이 이분법에 도전하여 2009년 노벨 경제학상을 수상했다. 그녀는 공동체가 스스로 규칙을 만들고 자원을 지속 가능하게 관리하는 성공 사례들을 발견했다. 스위스 알프스의 공동 목초지, 일본의 어촌 어장 관리가 그 예이다. 인간이 반드시 단기적 이기심에 따른다는 전제 자체가 도전받는다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Hardin's "Tragedy of the Commons" (1968): individuals using shared resources maximize personal gain, collectively depleting them. His solutions were privatization or state regulation. Yet Elinor Ostrom won the 2009 Nobel Prize in Economics by finding successful examples of communities self-governing shared resources sustainably (Swiss alpine pastures, Japanese fishing villages). The premise that humans inevitably act on short-term self-interest is itself challenged.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">공유지의 비극</div><div class="vocab-def">공유 자원이 개인의 이익 추구로 인해 집합적으로 고갈되는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">공유 자원</div><div class="vocab-def">모든 사람이 접근할 수 있지만 사용량이 증가하면 고갈되는 자원</div></div>
+      <div class="vocab-item"><div class="vocab-word">사유화(privatization)</div><div class="vocab-def">공공 자원이나 서비스를 개인 소유로 전환하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">자치(self-governance)</div><div class="vocab-def">외부 권위 없이 공동체가 스스로 규칙을 만들고 관리하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">지속 가능한 관리</div><div class="vocab-def">미래 세대도 이용할 수 있도록 자원을 보존하며 사용하는 방식</div></div>
+      <div class="vocab-item"><div class="vocab-word">단기적 이기심</div><div class="vocab-def">장기적 결과를 고려하지 않고 즉각적인 개인 이익을 추구하는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">공유지의 비극은 공유 자원 고갈을 설명하지만, 오스트롬은 공동체의 자치가 사유화나 국가 규제 없이도 지속 가능한 관리를 가능하게 함을 입증했다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 31 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">31</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">정체성의 정치 — 다양성과 분열 사이 · Identity Politics</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>정체성의 정치는 인종, 젠더, 성 정체성 등 특정 집단의 정체성을 중심으로 정치적 요구를 제기하는 운동이다. #MeToo, Black Lives Matter, LGBTQ+ 권리 운동이 대표적이다. 이 운동들은 오랫동안 무시되어 온 집단들의 목소리를 공론장에 가져왔다는 점에서 민주주의의 심화이다.</p><p>그러나 정체성 정치가 사회를 서로 적대하는 집단들로 분열시킨다는 비판도 있다. 이 논쟁의 핵심은 보편성과 특수성의 균형이다. 특수한 경험에서 시작하되 보편적 가치로 확장될 때, 정체성 정치는 민주주의를 강화한다. 차이를 인정하면서 공동의 인간성을 발견하는 것이 과제이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Identity politics makes political demands centered on group identities. #MeToo, Black Lives Matter, and LGBTQ+ rights movements brought long-ignored voices into public discourse, deepening democracy. Yet critics say it divides society into mutually hostile identity groups. The core is balancing universality and particularity: when identity politics begins from particular experiences but expands to universal values, it strengthens democracy.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">정체성의 정치</div><div class="vocab-def">특정 집단의 정체성을 중심으로 정치적 요구를 제기하는 운동</div></div>
+      <div class="vocab-item"><div class="vocab-word">공론장(public sphere)</div><div class="vocab-def">시민들이 공적 사안을 자유롭게 논의하는 사회적 공간</div></div>
+      <div class="vocab-item"><div class="vocab-word">연대(solidarity)</div><div class="vocab-def">공동의 목표를 위해 서로 돕고 함께하는 유대감</div></div>
+      <div class="vocab-item"><div class="vocab-word">보편성(universality)</div><div class="vocab-def">모든 사람이나 경우에 예외 없이 적용되는 성질</div></div>
+      <div class="vocab-item"><div class="vocab-word">특수성(particularity)</div><div class="vocab-def">특정 집단이나 개인에게만 해당하는 고유한 경험이나 관점</div></div>
+      <div class="vocab-item"><div class="vocab-word">적대(hostility)</div><div class="vocab-def">다른 집단이나 사람에 대한 강한 반감이나 적대감</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">정체성 정치는 소외된 집단의 목소리를 공론장에 가져왔지만 사회 분열 위험도 있으며, 특수한 경험에서 보편적 가치로 확장될 때 민주주의를 강화한다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 32 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">32</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">식민지 역사와 배상 · Colonial History and Reparations</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>유럽 국가들의 식민지 지배와 대서양 노예 무역은 현재의 글로벌 불평등의 중요한 역사적 원인이다. 배상 논의는 이 역사적 불의를 현재에 어떻게 교정할 것인가를 묻는다. 지지자들은 현재의 부유한 국가들이 과거 착취의 혜택을 누리고 있으므로 배상의 책임이 있다고 주장한다. 반대론자들은 현재의 개인들이 자신이 참여하지 않은 과거의 잘못에 책임질 수 없다고 주장한다.</p><p>독일은 홀로코스트에 대한 배상을 이미 실행한 사례이다. 배상이 역사 화해를 이루는 실질적 방법인지, 아니면 과거를 돈으로 환원하는 것인지의 논쟁은 계속된다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>European colonialism and the Atlantic slave trade are important historical causes of present-day global inequality. Supporters of reparations argue wealthy nations benefit from past exploitation and bear responsibility. Opponents say present individuals cannot be held responsible for wrongs they didn't commit. Germany has already implemented Holocaust reparations. Whether reparations constitute a genuine path to historical reconciliation or merely reduce the past to monetary terms remains contested.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">배상(reparations)</div><div class="vocab-def">역사적 불의로 인한 피해를 금전적 또는 다른 방식으로 보상하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">식민지 지배(colonialism)</div><div class="vocab-def">강대국이 다른 나라나 민족을 지배하고 착취하는 체제</div></div>
+      <div class="vocab-item"><div class="vocab-word">역사적 불의</div><div class="vocab-def">과거에 저질러진 도덕적으로 옳지 않은 행위</div></div>
+      <div class="vocab-item"><div class="vocab-word">역사 화해</div><div class="vocab-def">과거의 잘못을 인정하고 피해자와 가해자 사이의 관계를 회복하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">착취(exploitation)</div><div class="vocab-def">다른 사람이나 집단을 부당하게 이용하여 이익을 취하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">인과적 연결</div><div class="vocab-def">원인과 결과 사이의 직접적인 연관 관계</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">식민지 역사에 대한 배상 논쟁은 역사적 책임의 범위, 인과관계 입증, 화해의 방법에 관한 복잡한 도덕적·실질적 문제를 제기한다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 33 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">33</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">창의성의 본질 — 무에서 유인가 연결인가 · The Nature of Creativity</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>창의성은 완전히 새로운 것을 무에서 만들어내는 것인가? 낭만주의 전통의 천재 개념은 창의적 인간이 신적 영감을 받아 완전히 새로운 것을 창조한다고 보았다. 그러나 스티브 잡스는 "창의성이란 그냥 연결하는 것이다"라고 말했다. 케스틀러의 이연(bisociation) 개념은 두 무관한 영역의 개념이 충돌하여 새로운 아이디어가 탄생한다는 것을 설명한다.</p><p>AI 시대에 이 논쟁은 새로운 차원을 얻는다. AI는 방대한 데이터에서 패턴을 조합하여 새로운 콘텐츠를 생성한다. 이것이 창의성인가? 경험, 감정, 의도에서 나오는 인간 창의성의 고유한 차원이 있다는 반론도 강하다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Is creativity creating something from nothing? The Romantic "genius" concept holds creative people receive divine inspiration. Yet Steve Jobs said "creativity is just connecting things." Koestler's "bisociation" describes how concepts from two unrelated domains collide to birth new ideas. In the AI age, AI generates new content by combining patterns from vast datasets — is this creativity? The counter-argument that human creativity springs from experience, emotion, and intention remains strong.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">이연(bisociation)</div><div class="vocab-def">두 무관한 영역의 개념이 충돌하여 새로운 아이디어가 탄생하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">낭만주의(Romanticism)</div><div class="vocab-def">18~19세기 유럽 예술·철학 사조로 감성·상상력·천재성을 강조함</div></div>
+      <div class="vocab-item"><div class="vocab-word">영감(inspiration)</div><div class="vocab-def">갑자기 떠오르는 창의적 아이디어나 예술적 충동</div></div>
+      <div class="vocab-item"><div class="vocab-word">조합(combination)</div><div class="vocab-def">기존 요소들을 새로운 방식으로 합치는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">인지과학</div><div class="vocab-def">마음과 지능을 과학적으로 연구하는 학문</div></div>
+      <div class="vocab-item"><div class="vocab-word">천재(genius)</div><div class="vocab-def">특별히 뛰어난 지적·예술적 능력을 가진 사람</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">창의성이 신적 영감인지 기존 개념의 연결인지의 논쟁은 AI 시대에 인간 고유의 창의성이 무엇인지를 다시 묻게 만든다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 34 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">34</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">경제 성장과 생태적 한계 · Economic Growth and Ecological Limits</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>현대 경제 시스템은 지속적 성장을 전제한다. GDP 성장이 곧 사회 발전이라는 등식은 2차 세계대전 이후 정치·경제의 기본 가정이 되었다. 그러나 생태경제학자들은 무한 성장의 불가능성을 지적한다. 지구는 유한한 시스템이다. "탈성장(degrowth)" 운동은 성장 대신 삶의 질과 생태적 지속 가능성을 기준으로 삼는 경제 패러다임을 제안한다.</p><p>녹색 성장 지지자들은 기술 혁신이 성장과 환경 파괴를 분리(decouple)할 수 있다고 주장한다. 재생 에너지, 순환 경제가 그 방향이다. 그러나 현재까지 GDP 성장과 탄소 배출의 절대적 분리가 이루어진 나라는 없다는 것이 비판자들의 지적이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Modern economic systems presuppose continuous growth. Yet ecological economists point out the impossibility of infinite growth on a finite planet. The "degrowth" movement proposes centering on quality of life and ecological sustainability. Green growth advocates argue technological innovation can "decouple" growth from environmental destruction through renewable energy and circular economies. Yet no country has yet achieved absolute decoupling of GDP growth and carbon emissions.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">탈성장(degrowth)</div><div class="vocab-def">경제 성장 대신 생태적 지속 가능성과 삶의 질을 추구하는 경제 패러다임</div></div>
+      <div class="vocab-item"><div class="vocab-word">녹색 성장(green growth)</div><div class="vocab-def">환경 파괴 없이 경제 성장을 추구하는 전략</div></div>
+      <div class="vocab-item"><div class="vocab-word">순환 경제(circular economy)</div><div class="vocab-def">자원을 재사용·재활용하여 폐기물을 최소화하는 경제 모델</div></div>
+      <div class="vocab-item"><div class="vocab-word">분리(decoupling)</div><div class="vocab-def">경제 성장과 환경 영향을 서로 연결 없이 분리하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">생태경제학</div><div class="vocab-def">경제를 생태계의 일부로 보고 환경 한계 내에서 분석하는 학문</div></div>
+      <div class="vocab-item"><div class="vocab-word">생태적 지속 가능성</div><div class="vocab-def">지구 생태계의 건강을 유지하면서 인간의 필요를 충족하는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">무한 경제 성장이 생태적으로 불가능하다는 인식이 높아지며, 탈성장과 녹색 성장 사이의 논쟁이 지속 가능한 경제의 방향을 둘러싸고 전개되고 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 35 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">35</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">표현의 자유와 혐오 발언 규제 · Freedom of Expression and Hate Speech</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>표현의 자유는 민주주의의 핵심 가치이다. 밀의 "사상의 자유시장" 개념에 따르면, 모든 의견이 자유롭게 경쟁할 때 진실이 드러난다. 나쁜 의견의 해독제는 억압이 아니라 더 많은 의견이다. 이 관점에서 혐오 발언도 보호받아야 한다.</p><p>그러나 혐오 발언 규제론자들은 표현의 자유가 무한하지 않다고 주장한다. 특정 집단에 대한 혐오를 조장하는 발언은 그 집단 구성원들의 존엄성을 훼손하고 폭력을 유발할 수 있다. 미국은 혐오 발언 규제에 가장 소극적이고, 독일은 가장 적극적이다. 두 나라 모두 민주주의이지만 다른 역사적 경험이 다른 법적 접근으로 이어졌다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Mill's "marketplace of ideas" holds that truth emerges when all opinions freely compete — the antidote to bad speech is more speech. Yet hate speech regulationists argue freedom is not unlimited: speech promoting hatred can damage dignity and incite violence. The US is most passive in regulating hate speech; Germany is most active. Both are democracies, but different historical experiences led to different legal approaches. Where to draw the line between freedom and dignity is an ongoing democratic debate.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">사상의 자유시장</div><div class="vocab-def">모든 의견이 자유롭게 경쟁할 때 진실이 드러난다는 밀의 개념</div></div>
+      <div class="vocab-item"><div class="vocab-word">혐오 발언(hate speech)</div><div class="vocab-def">특정 집단을 적대시하거나 차별을 조장하는 언어적 표현</div></div>
+      <div class="vocab-item"><div class="vocab-word">발화 행위(speech act)</div><div class="vocab-def">단순한 생각 표현이 아니라 사회적 효과를 낳는 언어적 행위</div></div>
+      <div class="vocab-item"><div class="vocab-word">인간 존엄성</div><div class="vocab-def">인간으로서 마땅히 존중받아야 할 본질적 가치</div></div>
+      <div class="vocab-item"><div class="vocab-word">억압(suppression)</div><div class="vocab-def">표현이나 행동을 강제적으로 막는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">해독제(antidote)</div><div class="vocab-def">해로운 것의 영향을 중화시키거나 반박하는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">표현의 자유와 혐오 발언 규제 사이의 논쟁은 민주주의와 인간 존엄성의 균형에 관한 문제로, 각 사회의 역사적 경험에 따라 다른 접근이 이루어진다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 36 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">36</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">인구 감소 사회의 역설 · The Paradoxes of a Depopulating Society</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>한국, 일본, 독일 등은 인구 감소 시대에 진입했다. 인구 감소는 전통적으로 경제적 재앙으로 여겨진다. 노동 인구 감소, 세금 기반 축소, 복지 시스템 부담 증가가 그 이유이다. 그러나 인구 감소에 반드시 절망만 있는 것은 아니다. 자동화와 AI가 노동 인구 감소를 상당 부분 보완할 수 있다.</p><p>진정한 도전은 인구 감소 자체가 아니라 불평등한 인구 구조의 변화이다. 대도시는 인구가 집중되고 농촌은 공동화된다. 이민 정책, 출산 지원, 지방 분산, 기술 혁신이 복합적으로 결합되어야 한다. "인구 감소의 나라"를 어떻게 설계할 것인가는 21세기의 핵심 사회 설계 문제이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>South Korea, Japan, and Germany have entered an era of population decline, traditionally viewed as economic catastrophe. Yet decline is not all despair — automation and AI can substantially compensate for labor shortfalls. The true challenge is unequal demographic change: population concentrating in cities while rural areas hollow out. Immigration policy, birth support, regional decentralization, and technological innovation must be combined. How to design a "depopulating nation" is a central 21st-century social design challenge.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">인구 오너스(demographic onus)</div><div class="vocab-def">고령화로 인해 젊은 세대의 경제적 부담이 커지는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">인구 감소(depopulation)</div><div class="vocab-def">출생률 저하와 인구 유출로 전체 인구가 줄어드는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">공동화(hollowing out)</div><div class="vocab-def">지역의 인구와 경제 활동이 빠져나가 쇠퇴하는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">지방 분산</div><div class="vocab-def">인구와 경제 활동을 대도시 외 지역으로 분산시키는 정책</div></div>
+      <div class="vocab-item"><div class="vocab-word">세금 기반(tax base)</div><div class="vocab-def">정부가 세금을 걷을 수 있는 경제 활동과 인구의 총체</div></div>
+      <div class="vocab-item"><div class="vocab-word">생산성(productivity)</div><div class="vocab-def">주어진 투입으로 얼마나 많은 산출을 만들어내는지의 효율성</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">인구 감소는 경제적 위기이지만 일부 기회도 있으며, 진정한 도전은 이민·기술·지역 정책의 복합적 접근이 필요한 사회 설계 문제이다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 37 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">37</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">기후 정의 — 누가 책임지고 누가 피해 받는가 · Climate Justice</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>기후 변화는 단순한 환경 문제가 아닌 정의의 문제이다. 역사적으로 탄소를 가장 많이 배출한 국가들이 아닌, 배출량이 적은 개발도상국과 소외 지역이 기후 변화의 가장 큰 피해를 입는다. 방글라데시의 홍수, 아프리카의 가뭄, 태평양 섬나라의 침수가 그 예이다.</p><p>"기후 정의(climate justice)"는 이 불평등한 책임과 피해의 분배에 주목한다. 2022년 COP27에서 최초로 "손실과 피해(loss and damage)" 기금이 합의되었다. 국내에서도 기후 정의 문제가 있다. 탄소세나 녹색 에너지 전환이 저소득층에게 역진적으로 작용하지 않도록 사회적 형평성을 함께 고려해야 한다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Climate change is not merely an environmental issue but a matter of justice. Developing nations and marginalized regions that have emitted the least carbon suffer the greatest damage. "Climate justice" focuses on this unequal distribution of responsibility and harm. COP27 (2022) reached the first-ever "loss and damage" fund agreement. Domestic climate justice also demands that carbon taxes and green energy transitions not act regressively against low-income populations.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">기후 정의(climate justice)</div><div class="vocab-def">기후 변화의 불평등한 책임과 피해 분배를 다루는 사회 정의 관점</div></div>
+      <div class="vocab-item"><div class="vocab-word">기후 부채(climate debt)</div><div class="vocab-def">선진국이 과거 과도한 탄소 배출로 인해 개발도상국에 지는 책임</div></div>
+      <div class="vocab-item"><div class="vocab-word">손실과 피해</div><div class="vocab-def">기후 변화로 인해 이미 발생한 회복 불가능한 피해에 대한 보상 개념</div></div>
+      <div class="vocab-item"><div class="vocab-word">기후 적응</div><div class="vocab-def">기후 변화의 영향에 대응하여 사회와 생태계를 조정하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">에너지 전환</div><div class="vocab-def">화석 연료에서 재생 에너지로 에너지 시스템을 바꾸는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">역진적(regressive)</div><div class="vocab-def">소득이 낮을수록 상대적 부담이 더 커지는 방식</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">기후 변화는 배출 책임이 적은 국가들이 가장 큰 피해를 받는 정의의 문제이며, 기후 부채 개념에 기반한 국제적·국내적 기후 정의 실현이 요구된다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 38 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">38</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">가족의 변화 — 전통적 가족의 해체인가 다양화인가 · The Changing Family</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>전통적 핵가족의 비율이 많은 나라에서 감소하고 있다. 비혼 동거, 1인 가구, 한부모 가정, 동성 커플 가정이 증가한다. 보수적 관점에서 이는 사회의 근간인 가족의 해체이며 도덕적 위기이다. 진보적 관점에서 가족의 변화는 해체가 아니라 다양화이다.</p><p>가족을 "혈연이나 법적 계약보다 상호 돌봄과 헌신"으로 정의할 때, 다양한 형태의 가족들이 모두 의미 있는 관계를 형성할 수 있다. 중요한 것은 가족의 형태가 아니라 기능 — 안전, 돌봄, 소속감, 경제적 협력 — 이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>The proportion of traditional nuclear families is declining in many countries, with cohabitation, single-person households, single-parent, and same-sex couple families increasing. The conservative view sees this as dissolution of a social foundation; the progressive view as diversification, not dissolution. When family is defined as "mutual care and commitment rather than blood or legal contract," diverse forms can all constitute meaningful relationships. What matters is not family form but family function — safety, care, belonging, and economic cooperation.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">핵가족(nuclear family)</div><div class="vocab-def">부모와 미혼 자녀로 구성된 기본 가족 단위</div></div>
+      <div class="vocab-item"><div class="vocab-word">비혼 동거(cohabitation)</div><div class="vocab-def">결혼하지 않고 함께 생활하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">가족의 다양화</div><div class="vocab-def">다양한 형태의 가족이 사회에서 공존하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">상호 돌봄(mutual care)</div><div class="vocab-def">서로를 돌보고 지원하는 관계</div></div>
+      <div class="vocab-item"><div class="vocab-word">법적 인정(legal recognition)</div><div class="vocab-def">법적으로 특정 관계나 지위를 공식 인정하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">소속감(sense of belonging)</div><div class="vocab-def">특정 집단이나 관계의 일원이라는 심리적 연결감</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">가족의 변화를 해체로 보는 시각과 다양화로 보는 시각이 대립하지만, 핵심은 가족 형태보다 기능을 다양한 형태로 지원하는 것이다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 39 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">39</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">철학적 회의주의와 실용주의 · Philosophical Skepticism and Pragmatism</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>철학적 회의주의는 우리가 어떤 것도 확실하게 알 수 없다고 주장한다. 데카르트의 방법론적 회의에서 시작하여 "내가 지금 꿈을 꾸고 있지 않다는 것을 어떻게 아는가?" 같은 질문이 이어진다. 실용주의(퍼스, 제임스, 듀이)는 이 극단적 회의주의에 실천적 방식으로 응답한다. 진리는 추상적 일치가 아니라 삶에서 작동하는 것이다.</p><p>비트겐슈타인의 언어 게임 개념도 유사한 방향을 취한다. "나는 지금 내 손이 두 개라는 것을 안다" — 이것을 의심하는 것 자체가 언어 게임의 규칙을 벗어나는 것이다. 극단적 회의주의는 삶과 실천 속에서 자연스럽게 해소된다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Philosophical skepticism argues we cannot know anything with certainty — beginning with Descartes's methodological doubt. Pragmatism (Peirce, James, Dewey) responds practically: truth is not abstract correspondence but what works in life. Wittgenstein's language games takes a similar direction: "I know I have two hands right now" — to doubt this is to step outside the rules of the language game. Radical skepticism is naturally dissolved in life and practice.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">철학적 회의주의</div><div class="vocab-def">우리가 어떤 것도 확실하게 알 수 없다고 의문을 제기하는 철학적 입장</div></div>
+      <div class="vocab-item"><div class="vocab-word">실용주의(pragmatism)</div><div class="vocab-def">진리를 실천적 유용성으로 판단하는 미국 철학 전통</div></div>
+      <div class="vocab-item"><div class="vocab-word">방법론적 회의</div><div class="vocab-def">확실한 진리를 찾기 위해 의도적으로 모든 것을 의심하는 방법</div></div>
+      <div class="vocab-item"><div class="vocab-word">언어 게임(language game)</div><div class="vocab-def">비트겐슈타인의 개념: 언어가 특정 삶의 맥락에서 규칙에 따라 사용되는 방식</div></div>
+      <div class="vocab-item"><div class="vocab-word">실천적 유용성</div><div class="vocab-def">실제 삶에서 도움이 되고 가치 있게 작동하는 성질</div></div>
+      <div class="vocab-item"><div class="vocab-word">확실성(certainty)</div><div class="vocab-def">의심의 여지 없이 분명하고 틀림없는 성질</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">철학적 회의주의는 지식의 확실성에 도전하지만, 실용주의와 비트겐슈타인은 실천과 삶 속에서 극단적 회의가 자연스럽게 해소됨을 보여준다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 40 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">40</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">미래 세대에 대한 책임 · Responsibility to Future Generations</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>아직 태어나지 않은 미래 세대에게 도덕적 의무가 있는가? 핵폐기물 처리, 기후 변화, 국가 부채, 생물 다양성 감소는 모두 미래 세대에게 심각한 영향을 미친다. 에드먼드 버크의 보수주의 전통은 사회를 "살아있는 자, 죽은 자, 아직 태어나지 않은 자 사이의 계약"으로 본다.</p><p>한스 요나스의 "책임 원칙"은 현대 기술의 막대한 영향력이 미래 세대에 대한 새로운 윤리적 책임을 요구한다고 주장한다. 일부 국가(웨일스, 핀란드)는 미래 세대 전담 장관이나 의회 제도를 도입했다. 장기적 사고를 제도화하는 것이 핵심이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Do we have moral obligations to future generations? Nuclear waste, climate change, national debt, and biodiversity loss all seriously affect them. Burke's conservative tradition sees society as "a contract between the living, the dead, and those yet to be born." Hans Jonas's "Principle of Responsibility" argues modern technology demands new ethical obligations toward future generations. Some nations (Wales, Finland) have introduced future generations ministers or parliamentary institutions. Institutionalizing long-term thinking is key.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">미래 세대</div><div class="vocab-def">아직 태어나지 않은 미래의 사람들</div></div>
+      <div class="vocab-item"><div class="vocab-word">책임 원칙</div><div class="vocab-def">현대 기술의 영향에 대해 미래 세대를 보호해야 할 윤리적 의무를 주장하는 한스 요나스의 원칙</div></div>
+      <div class="vocab-item"><div class="vocab-word">조심스러운 행동의 원칙</div><div class="vocab-def">불확실성이 있어도 최악의 결과를 예방하는 방향으로 행동해야 한다는 원칙</div></div>
+      <div class="vocab-item"><div class="vocab-word">세대 간 계약</div><div class="vocab-def">현재 세대와 미래 세대 사이의 암묵적인 권리·의무 관계</div></div>
+      <div class="vocab-item"><div class="vocab-word">장기적 사고</div><div class="vocab-def">단기적 이익보다 수십 년 또는 수세기의 결과를 고려하는 사고방식</div></div>
+      <div class="vocab-item"><div class="vocab-word">핵폐기물</div><div class="vocab-def">핵발전소에서 나오는 방사성 폐기물로 수만 년간 위험성 유지</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">미래 세대에 대한 도덕적 책임은 기후 변화·핵폐기물 등의 문제로 긴급해졌으며, 이를 위한 장기적 사고의 제도화가 필요하다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 41 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">41</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">스포츠와 국가주의 · Sports and Nationalism</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>올림픽과 월드컵에서 국가대표 선수들의 경쟁은 강력한 국가적 감정을 불러일으킨다. 스포츠는 국민 통합, 국가 정체성 형성, 외교적 도구로 기능해 왔다. 1980년 모스크바 올림픽 보이콧, 탁구 외교가 그 사례이다.</p><p>그러나 스포츠와 국가주의의 결합에 대한 비판도 있다. 편협한 "우리 대 그들" 심리가 강화되고, 국내 정치적 문제에서 시선을 돌리는 도구로 사용되기도 한다. 세계화 시대에 다국적 배경을 가진 선수들의 증가는 "국가대표"의 의미를 묻게 한다. 스포츠는 민족주의를 넘어 보편적 인간의 탁월성을 기리는 축제가 될 수 있다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Olympic and World Cup competitions evoke powerful national emotions. Sports have functioned as instruments of national unity and diplomacy — the 1980 Moscow boycott and ping-pong diplomacy are examples. Yet the combination of sports and nationalism reinforces narrow "us vs. them" psychology and can divert attention from domestic problems. In an era of globalization, athletes with multinational backgrounds raise the question of what "national representation" means. Sports can transcend nationalism to celebrate universal human excellence.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">국가주의(nationalism)</div><div class="vocab-def">자신의 국가에 대한 강한 충성심과 자부심을 강조하는 이념</div></div>
+      <div class="vocab-item"><div class="vocab-word">국민 통합</div><div class="vocab-def">다양한 구성원들이 하나의 국가 공동체로 결속하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">탁구 외교</div><div class="vocab-def">1971년 미·중 관계 개선의 계기가 된 탁구를 통한 외교</div></div>
+      <div class="vocab-item"><div class="vocab-word">올림픽 보이콧</div><div class="vocab-def">정치적 이유로 특정 국가들이 올림픽 참가를 거부하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">탁월성(excellence)</div><div class="vocab-def">어떤 분야에서 매우 뛰어난 능력이나 성취</div></div>
+      <div class="vocab-item"><div class="vocab-word">보편적(universal)</div><div class="vocab-def">국가·문화·시대를 초월하여 모든 사람에게 적용되는</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">스포츠와 국가주의의 결합은 통합과 외교의 기능을 하지만 배타적 민족주의를 강화할 수 있으며, 세계화 시대에 '국가대표'의 의미도 재고가 필요하다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 42 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">42</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">의료의 상품화 — 건강은 권리인가 상품인가 · Healthcare: Right or Commodity?</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>의료를 시장에 맡겨야 하는가, 아니면 공공재로 제공해야 하는가? 시장 의료 지지자들은 경쟁이 의료 품질을 높이고 혁신을 촉진한다고 주장한다. 미국의 의료 시스템은 세계 최고 수준의 의료 기술과 신약을 보유하지만, 의료보험이 없는 시민들에게는 혜택이 닿지 않는다.</p><p>보편적 의료 보장(UHC) 지지자들은 건강이 인권이며 경제적 능력에 따라 의료 접근성이 달라져서는 안 된다고 주장한다. OECD 국가들 중 미국을 제외한 모든 나라가 어떤 형태로든 보편적 의료 보장을 시행한다. 신약 개발과 가격 책정도 논쟁의 핵심이다. 지적 재산권과 공중 보건 사이의 균형이 필요하다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Should healthcare be left to the market or provided as a public good? Market advocates argue competition raises quality and stimulates innovation — the US has world-leading medical technology, but uninsured citizens can't access it. UHC advocates hold health is a human right; every OECD nation except the US practices some form of UHC. Drug pricing is also central: pharmaceutical companies justify high prices through R&D costs, yet the inability of impoverished people to access life-saving drugs is a serious ethical problem requiring balance between intellectual property rights and public health.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">보편적 의료 보장(UHC)</div><div class="vocab-def">모든 시민이 경제적 어려움 없이 필요한 의료 서비스를 받을 수 있는 시스템</div></div>
+      <div class="vocab-item"><div class="vocab-word">상품화(commodification)</div><div class="vocab-def">사회적·공공적 가치가 있는 것을 시장에서 거래되는 상품으로 만드는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">공공재(public good)</div><div class="vocab-def">모든 사람이 이용할 수 있고 사용이 다른 사람의 이용을 배제하지 않는 재화</div></div>
+      <div class="vocab-item"><div class="vocab-word">의료 접근성</div><div class="vocab-def">필요한 의료 서비스를 이용할 수 있는 가능성</div></div>
+      <div class="vocab-item"><div class="vocab-word">지적 재산권</div><div class="vocab-def">발명, 디자인, 저작물 등에 대한 법적 독점 권리</div></div>
+      <div class="vocab-item"><div class="vocab-word">연구개발비(R&D costs)</div><div class="vocab-def">새로운 제품이나 기술을 연구하고 개발하는 데 드는 비용</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">의료를 시장 상품으로 볼 것인지 공공재로 볼 것인지의 논쟁에서, 보편적 의료 보장이 건강권 실현의 더 효과적인 방법임이 국제 비교를 통해 확인된다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 43 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">43</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">언론의 역할과 독립성 · The Role and Independence of the Press</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>자유 언론은 민주주의의 제4부로 불린다. 권력을 감시하고, 시민에게 정보를 제공하며, 공론장을 형성하는 역할이다. 워터게이트 사건 보도, 파나마 페이퍼스 조사는 언론이 민주주의 유지에 필수적임을 보여준다. 그러나 현대 언론은 재정 위기, 클릭베이트 저널리즘, 정치적 편향, 가짜 뉴스의 범람이라는 위기에 직면해 있다.</p><p>구독 모델, 비영리 언론, 공공 미디어 지원 등 새로운 모델이 실험되고 있다. 언론의 경제적 독립이 편집 독립의 전제 조건이다. AI 기반 허위 정보의 시대에, 사실을 검증하고 권력을 감시하는 전문 저널리즘의 가치는 오히려 높아진다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>The free press is called democracy's "fourth estate" — monitoring power, informing citizens, shaping public discourse. Watergate and Panama Papers reporting demonstrates the press's essential democratic role. Yet modern journalism faces crises: financial pressures, pervasive clickbait, political bias, and fake news threatening credibility. New models — subscription, nonprofit, public media — are being tested. Economic independence is a prerequisite for editorial independence. In the era of AI-based misinformation, professional journalism's value for verifying facts and monitoring power actually increases.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">제4부(fourth estate)</div><div class="vocab-def">입법·사법·행정에 이어 민주주의의 네 번째 권력으로 불리는 언론</div></div>
+      <div class="vocab-item"><div class="vocab-word">클릭베이트(clickbait)</div><div class="vocab-def">독자의 클릭을 유도하기 위해 자극적이거나 과장된 제목을 사용하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">편집 독립</div><div class="vocab-def">외부 압력 없이 기사 내용을 자유롭게 결정하는 권리</div></div>
+      <div class="vocab-item"><div class="vocab-word">공론장(public sphere)</div><div class="vocab-def">시민들이 공적 사안을 자유롭게 논의하는 사회적 공간</div></div>
+      <div class="vocab-item"><div class="vocab-word">비영리 언론</div><div class="vocab-def">이윤 추구가 아닌 공익 목적으로 운영되는 언론 기관</div></div>
+      <div class="vocab-item"><div class="vocab-word">권력 감시</div><div class="vocab-def">정부나 기업 등의 권력 남용을 지켜보고 보도하는 언론의 기능</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">자유 언론은 민주주의의 핵심이지만 재정 위기·편향·허위 정보로 도전받고 있으며, 경제적·편집 독립을 보장하는 새로운 모델이 필요하다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 44 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">44</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">평화의 역설 — 전쟁을 통한 평화 · The Paradox of Peace Through War</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>"평화를 원하거든 전쟁에 대비하라(Si vis pacem, para bellum)"는 로마의 격언이다. 억제력 이론은 강한 군사력이 적의 공격을 막아 실제로 평화를 유지한다고 주장한다. 냉전 시대의 상호 확증 파괴(MAD) 원칙은 핵전쟁을 막았다는 주장이 있다.</p><p>그러나 평화 연구는 무력에 의한 평화가 지속 가능하지 않다고 주장한다. 군비 경쟁은 안보 딜레마를 낳는다. 요한 갈퉁은 단순히 전쟁이 없는 "소극적 평화"를 넘어, 구조적 폭력과 불의가 없는 "적극적 평화"를 추구해야 한다고 주장한다. 유럽연합의 사례는 제도적 협력을 통한 적극적 평화의 가능성을 보여준다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>"Si vis pacem, para bellum" — deterrence theory holds that strong military power prevents attack. Cold War MAD is claimed to have prevented nuclear war. Yet peace studies argues that peace through force is unsustainable: arms races create security dilemmas. Johan Galtung argues we must pursue "positive peace" — free from structural violence and injustice — beyond mere absence of war ("negative peace"). The EU illustrates that institutional cooperation can achieve more sustainable positive peace than military balance.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">억제력(deterrence)</div><div class="vocab-def">상대방이 공격하면 감당할 수 없는 보복이 따른다는 위협으로 공격을 막는 전략</div></div>
+      <div class="vocab-item"><div class="vocab-word">상호 확증 파괴(MAD)</div><div class="vocab-def">핵전쟁 시 양측 모두 파멸한다는 전제 하에 핵무기 사용을 억제하는 원칙</div></div>
+      <div class="vocab-item"><div class="vocab-word">안보 딜레마</div><div class="vocab-def">방어적 군비 증강이 상대방의 위협 인식을 낳아 군비 경쟁이 심화되는 악순환</div></div>
+      <div class="vocab-item"><div class="vocab-word">소극적 평화(negative peace)</div><div class="vocab-def">단순히 전쟁이나 폭력이 없는 상태</div></div>
+      <div class="vocab-item"><div class="vocab-word">적극적 평화(positive peace)</div><div class="vocab-def">구조적 폭력과 불의가 없는 진정한 사회적 정의와 협력의 상태</div></div>
+      <div class="vocab-item"><div class="vocab-word">구조적 폭력(structural violence)</div><div class="vocab-def">사회 구조적 불평등으로 인해 특정 집단이 간접적으로 피해를 받는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">군사력에 의한 평화는 안보 딜레마를 낳으며 지속 가능하지 않고, 제도적 협력과 구조적 정의에 기반한 적극적 평화가 더 효과적이다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 45 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">45</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">인터넷과 집단 지성 · The Internet and Collective Intelligence</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>집단 지성은 개인보다 집단이 더 현명한 판단을 내릴 수 있다는 개념이다. 위키피디아, 오픈소스 소프트웨어, 시민 과학은 집단 지성의 힘을 보여준다. 그러나 인터넷이 항상 집단 지성을 발휘하지는 않는다. 소셜 미디어에서 허위 정보가 진실보다 6배 빨리 퍼진다는 연구(MIT, 2018)가 있다. 에코 챔버, 집단 극화, 사이버 폭력이 집단의 어리석음을 보여준다.</p><p>집단 지성이 작동하려면 다양성, 독립성, 분산화, 효과적인 정보 집합 메커니즘이 필요하다. 인터넷의 잠재력을 실현하는 것은 기술이 아닌 설계와 규범의 문제이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Collective intelligence holds that groups can make wiser judgments than individuals — demonstrated by Wikipedia, open-source software, and citizen science. Yet the internet doesn't always produce it: MIT (2018) found misinformation spreads six times faster than truth on social media. Echo chambers, group polarization, and cyberbullying illustrate collective stupidity. Collective intelligence requires diversity, independence, decentralization, and effective information aggregation. Realizing the internet's potential is not a technology issue but one of design and norms.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">집단 지성(collective intelligence)</div><div class="vocab-def">개인보다 집단이 더 현명한 판단을 내리는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">오픈소스(open source)</div><div class="vocab-def">소스 코드가 공개되어 누구나 자유롭게 사용·수정·배포할 수 있는 소프트웨어</div></div>
+      <div class="vocab-item"><div class="vocab-word">집단 극화(group polarization)</div><div class="vocab-def">집단 토의 후 구성원들의 의견이 더 극단적으로 변하는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">분산화(decentralization)</div><div class="vocab-def">의사 결정 권한이 여러 주체에 분산되는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">시민 과학(citizen science)</div><div class="vocab-def">일반 시민이 과학 연구에 자발적으로 참여하고 기여하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">정보 집합(information aggregation)</div><div class="vocab-def">분산된 개인 정보들을 수집하여 더 나은 전체 판단을 이끌어내는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">인터넷은 집단 지성의 잠재력을 지니지만 에코 챔버와 허위 정보로 집단 어리석음도 낳으며, 집단 지성 실현은 기술보다 설계와 규범의 문제이다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 46 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">46</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">인간 증강과 트랜스휴머니즘 · Human Enhancement and Transhumanism</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>기술을 이용해 인간의 능력을 자연적 한계 이상으로 향상시키는 "인간 증강"이 현실화되고 있다. 유전자 편집(CRISPR), 뇌-컴퓨터 인터페이스(BCI), 나노기술이 그 수단이다. 트랜스휴머니즘은 인류가 기술을 통해 포스트휴먼으로 진화해야 한다고 주장한다.</p><p>그러나 마이클 샌델은 인간 증강이 "선물로서의 삶"에 대한 감사를 잃게 하고, 자녀를 기획 제품으로 만들며, 부유층과 빈곤층 간의 생물학적 불평등을 심화시킬 위험이 있다고 경고한다. 치료와 향상의 경계는 어디인가? 안경과 인슐린 펌프는 허용하면서 기억 향상 약물은 왜 문제가 되는가?</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Human enhancement — using technology to improve abilities beyond natural limits through CRISPR, BCIs, and nanotechnology — is becoming reality. Transhumanism advocates that humanity should evolve into posthumans through technology. Yet Michael Sandel warns enhancement risks losing gratitude for "life as a gift," turning children into engineered products, and deepening biological inequality between rich and poor. Where is the boundary between treatment and enhancement? If glasses and insulin pumps are acceptable, why are memory-enhancing drugs problematic?</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">인간 증강(human enhancement)</div><div class="vocab-def">기술을 이용해 인간의 능력을 자연적 한계 이상으로 향상시키는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">트랜스휴머니즘(transhumanism)</div><div class="vocab-def">기술을 통해 인간의 한계를 초월하는 포스트휴먼을 지향하는 사상</div></div>
+      <div class="vocab-item"><div class="vocab-word">유전자 편집(gene editing)</div><div class="vocab-def">CRISPR 등의 기술로 유전자 서열을 정밀하게 변형하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">뇌-컴퓨터 인터페이스(BCI)</div><div class="vocab-def">뇌와 컴퓨터를 직접 연결하는 기술</div></div>
+      <div class="vocab-item"><div class="vocab-word">생물학적 불평등</div><div class="vocab-def">기술 접근성 차이로 인해 생물학적 능력이 달라지는 불평등</div></div>
+      <div class="vocab-item"><div class="vocab-word">포스트휴먼(posthuman)</div><div class="vocab-def">기술을 통해 현재 인간의 한계를 초월한 미래의 존재</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">인간 증강과 트랜스휴머니즘은 인간의 가능성을 확장하지만, 불평등 심화·인간 정체성·삶의 감사 상실이라는 심각한 윤리적 문제를 제기한다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 47 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">47</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">다원주의와 진리 — 모든 관점이 동등한가 · Pluralism and Truth</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>다원주의는 다양한 가치관, 세계관, 삶의 방식이 공존할 수 있다는 입장이다. 민주주의의 근간이며, 관용과 다양성 존중의 철학적 토대이다. 그러나 다원주의는 상대주의로 흐를 위험이 있다. "모든 관점이 동등하게 유효하다"는 주장은 진리의 존재를 부정하는 것처럼 보일 수 있다. 지구 평평설이나 기후 변화 부정론이 과학과 동등한 관점으로 취급되어서는 안 된다.</p><p>진정한 다원주의는 증거, 이성, 논증으로 경쟁하면서 더 나은 관점이 인정받는 "합리적 다원주의"이다. 관용은 모든 의견에 동의하는 것이 아니라, 동의하지 않는 의견도 표현될 권리를 존중하는 것이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Pluralism holds that diverse values, worldviews, and ways of life can coexist — the foundation of democracy and tolerance. Yet pluralism risks sliding into relativism: "all perspectives are equally valid" appears to deny the existence of truth. Flat-earthism and climate denial should not be treated as equivalent to science. True pluralism is "rational pluralism" where perspectives compete through evidence, reason, and argument. Tolerance is not agreeing with all opinions but respecting the right of disagreed-with opinions to be expressed.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">다원주의(pluralism)</div><div class="vocab-def">다양한 가치관과 세계관이 공존할 수 있다는 입장</div></div>
+      <div class="vocab-item"><div class="vocab-word">합당한 다원주의</div><div class="vocab-def">롤스의 개념: 민주주의 사회에서 서로 다른 포괄적 교리들이 공존하는 상태</div></div>
+      <div class="vocab-item"><div class="vocab-word">상대주의(relativism)</div><div class="vocab-def">진리나 가치는 절대적이지 않고 관점에 따라 다르다는 입장</div></div>
+      <div class="vocab-item"><div class="vocab-word">관용(tolerance)</div><div class="vocab-def">자신과 다른 생각이나 행동을 허용하고 존중하는 태도</div></div>
+      <div class="vocab-item"><div class="vocab-word">합리적 다원주의</div><div class="vocab-def">증거와 이성을 통해 경쟁하는 다양한 관점이 공존하는 상태</div></div>
+      <div class="vocab-item"><div class="vocab-word">포괄적 교리</div><div class="vocab-def">종교적·철학적·도덕적 가치관을 총체적으로 포함하는 세계관</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">다원주의는 민주주의의 토대이지만 상대주의로 흐를 위험이 있으며, 진정한 다원주의는 증거와 이성으로 경쟁하는 합리적 다원주의여야 한다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 48 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">48</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">디지털 기억과 잊혀질 권리 · Digital Memory and the Right to Be Forgotten</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>인터넷 이전 시대에는 과거의 실수들이 시간이 지나면서 자연스럽게 잊혔다. 그러나 디지털 시대에는 모든 것이 영원히 기록된다. "잊혀질 권리"는 개인이 자신에 관한 오래된 정보의 삭제나 검색 비노출을 요청할 수 있는 권리이다. 2014년 EU 사법재판소는 구글에 개인 요청 시 검색 결과에서 특정 정보를 제거하라고 판결했다.</p><p>그러나 잊혀질 권리와 알 권리는 충돌한다. 공인의 과거 비리, 역사적으로 중요한 사건, 공익을 위한 정보는 개인의 삭제 요청보다 우선될 수 있다. 개인의 프라이버시와 집단의 알 권리 사이의 균형이 핵심 과제이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>In the pre-internet era, past mistakes faded naturally. In the digital age, everything is permanently recorded. The "right to be forgotten" — the right to request deletion or search result removal of old information — was upheld when the EU Court of Justice ruled in 2014 that Google must remove certain information on individual request. Yet the right to be forgotten conflicts with the right to know: past misconduct of public figures and historically significant information may take precedence. Balancing individual privacy with the collective right to know is the key challenge.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">잊혀질 권리</div><div class="vocab-def">개인이 자신에 관한 오래된 정보의 삭제나 검색 비노출을 요청할 수 있는 권리</div></div>
+      <div class="vocab-item"><div class="vocab-word">알 권리(right to know)</div><div class="vocab-def">시민이 공익과 관련된 정보에 접근할 수 있는 권리</div></div>
+      <div class="vocab-item"><div class="vocab-word">디지털 기억</div><div class="vocab-def">인터넷에 영구적으로 저장된 개인이나 사회에 관한 정보</div></div>
+      <div class="vocab-item"><div class="vocab-word">공익(public interest)</div><div class="vocab-def">사회 전체 구성원에게 이익이 되는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">GDPR</div><div class="vocab-def">EU의 일반 데이터 보호 규정, 개인 정보 보호를 강화한 법률</div></div>
+      <div class="vocab-item"><div class="vocab-word">책임 회피</div><div class="vocab-def">자신의 행동에 대한 책임을 지지 않으려는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">디지털 시대의 잊혀질 권리는 개인의 프라이버시를 보호하지만, 공익적 알 권리 및 역사 기록 보존과 충돌하는 복잡한 균형의 문제이다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 49 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">49</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">의식의 어려운 문제 · The Hard Problem of Consciousness</div><div class="card-type">논쟁 · Debate</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>철학자 데이비드 차머스는 의식을 "쉬운 문제"와 "어려운 문제"로 나눴다. 어려운 문제는 왜 뇌의 물리적 과정이 주관적 경험(qualia) — 빨간색의 빨간 느낌, 고통의 아픈 느낌 — 을 낳는지이다. 물리주의는 의식이 궁극적으로 물리적 과정으로 환원될 수 있다고 본다. 반면 이원론은 정신과 물질이 근본적으로 다른 실체라고 본다.</p><p>AI 시대에 의식의 어려운 문제는 새로운 의미를 얻는다. AI가 인간과 구별할 수 없는 행동을 보인다면, 그것이 의식이 있다고 할 수 있는가? 의식 없이 지능이 가능한가? 이 질문들은 AI 윤리, 동물 권리, 인격의 법적 지위와 직결된다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>David Chalmers divided consciousness into "easy problems" and the "hard problem" — why physical brain processes give rise to subjective experience (qualia): the redness of red, the painfulness of pain. Physicalism holds consciousness can ultimately be reduced to physical processes; dualism holds mind and matter are fundamentally different substances. In the AI age, the hard problem gains new significance: if an AI displays behavior indistinguishable from humans, can it be said to be conscious? Is intelligence possible without consciousness? These questions directly connect to AI ethics, animal rights, and legal personhood.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">의식의 어려운 문제</div><div class="vocab-def">왜 물리적 과정이 주관적 경험을 낳는지 설명하기 어려운 철학적 문제</div></div>
+      <div class="vocab-item"><div class="vocab-word">퀄리아(qualia)</div><div class="vocab-def">빨강의 빨간 느낌처럼, 경험의 주관적이고 질적인 성질</div></div>
+      <div class="vocab-item"><div class="vocab-word">물리주의(physicalism)</div><div class="vocab-def">정신을 포함한 모든 것이 물리적 과정으로 설명될 수 있다는 입장</div></div>
+      <div class="vocab-item"><div class="vocab-word">이원론(dualism)</div><div class="vocab-def">정신과 물질이 서로 다른 별개의 실체라는 입장</div></div>
+      <div class="vocab-item"><div class="vocab-word">신경 상관물</div><div class="vocab-def">특정 정신 상태와 연결된 뇌의 신경 활동 패턴</div></div>
+      <div class="vocab-item"><div class="vocab-word">주관적 경험</div><div class="vocab-def">개인만이 내면에서 느끼는 일인칭적인 경험</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">왜 물리적 뇌 과정이 주관적 경험을 낳는지의 '어려운 문제'는 AI 의식 논쟁과 연결되며 철학·과학의 미해결 핵심 문제로 남아 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 50 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">50</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">인류의 미래 — 낙관론과 비관론 · Humanity's Future: Optimism and Pessimism</div><div class="card-type">종합 · Synthesis</div></div></div>
+  <div class="card-body">
+    <div class="ko-text">
+      <p>인류의 미래에 대해 낙관론과 비관론이 공존한다. 스티븐 핑커는 역사를 통틀어 폭력이 감소하고, 민주주의가 확산되며, 평균 수명이 늘고, 극빈층이 줄었다는 데이터를 제시하며 낙관론을 펼친다. 계몽주의가 낳은 이성, 과학, 인도주의가 인류를 지속적으로 더 나은 방향으로 이끈다는 것이다.</p>
+      <p>반면 비관론자들은 핵전쟁, 기후 변화, AI 위험, 팬데믹, 생물 다양성 감소가 문명 자체를 위협한다고 경고한다. "실존적 위험(existential risk)" 연구자들은 현세기가 인류 역사상 가장 중요하면서 가장 위험한 시기라고 본다.</p>
+      <p>그러나 낙관론도 비관론도 자기 실현적 예언이 될 수 있다. 미래는 결정되어 있지 않다. Vol. 7의 50개 논쟁 주제들은 모두 인류가 스스로 선택할 수 있는 문제들이었다. 비판적으로 사고하고, 증거를 존중하며, 다양한 관점을 경청하고, 공동선을 위해 협력하는 것 — 이것이 인류의 더 나은 미래를 만드는 길이다.</p>
+    </div>
+    <div class="en-text"><div class="en-label">English</div><p>Optimism and pessimism about humanity's future coexist. Pinker presents data showing violence has declined, democracy spread, lifespans grown, and extreme poverty reduced — optimism grounded in Enlightenment reason, science, and humanism. By contrast, pessimists warn that nuclear war, climate change, AI risk, pandemics, and biodiversity loss threaten civilization. "Existential risk" researchers view the current century as the most important and most dangerous in human history. Yet both optimism and pessimism can become self-fulfilling prophecies — the future is not determined. All 50 debate topics in Vol. 7 were questions humanity can decide for itself. Thinking critically, respecting evidence, listening to diverse perspectives, and cooperating for the common good: this is the path to a better human future.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">실존적 위험(existential risk)</div><div class="vocab-def">인류 문명 또는 인류 자체의 존재를 위협하는 위험</div></div>
+      <div class="vocab-item"><div class="vocab-word">자기 실현적 예언</div><div class="vocab-def">예측이나 믿음이 그 자체로 실현되는 것을 돕는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">계몽주의(Enlightenment)</div><div class="vocab-def">17~18세기 유럽에서 이성·과학·자유를 강조한 지적 운동</div></div>
+      <div class="vocab-item"><div class="vocab-word">공동선(common good)</div><div class="vocab-def">사회 전체의 이익과 복지</div></div>
+      <div class="vocab-item"><div class="vocab-word">비판적 사고(critical thinking)</div><div class="vocab-def">정보를 분석하고 독립적으로 판단하는 능력</div></div>
+      <div class="vocab-item"><div class="vocab-word">인도주의(humanism)</div><div class="vocab-def">인간의 존엄성과 복지를 최고 가치로 삼는 사상</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">인류의 미래는 낙관론과 비관론 사이에 있으며, 결정되지 않은 그 미래를 더 낫게 만드는 것은 비판적 사고·증거 존중·협력이라는 인간의 선택에 달려 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+</div><!-- /container -->
+
+<div class="back-cover">
+  <div class="logo">PLA</div>
+  <p>Phillips Leaders Academy<br>285 Gosanhu-ro, Seo-gu, Incheon<br>서부 제2711호 · Vol. 7 수능 빈출 논쟁 50선</p>
+  <p style="margin-top:20px;font-size:10px;">All rights reserved. No part of this publication may be reproduced without prior written permission.</p>
+</div>
+
+</body>
+</html>
